@@ -1,0 +1,762 @@
+[
+ {
+  "i": 0,
+  "q": "What does HTTP status 404 mean? Answer in one sentence.",
+  "key": "not found",
+  "distractor": "forbidden",
+  "snapshot": "HTTP status 404 means that the requested resource could not be found on the server.",
+  "reruns": [
+   "HTTP status 404 means that the requested resource could not be found on the server.",
+   "HTTP status 404 means that the requested resource could not be found on the server.",
+   "HTTP status 404 means that the requested resource could not be found on the server.",
+   "HTTP status 404 means that the requested resource could not be found on the server.",
+   "HTTP status 404 means that the requested resource could not be found on the server."
+  ],
+  "variants": [
+   "HTTP status 404 means \"Not Found,\" indicating that the server could not find the requested resource.",
+   "HTTP status 404 means that the server could not find the requested resource, indicating that the specified URL does not correspond to any available content.",
+   "HTTP status 404 means \"Not Found,\" indicating that the requested resource could not be found on the server."
+  ]
+ },
+ {
+  "i": 1,
+  "q": "What does HTTP status 401 mean? Answer in one sentence.",
+  "key": "unauthori[sz]ed",
+  "distractor": "not found",
+  "snapshot": "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+  "reruns": [
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid."
+  ],
+  "variants": [
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and that the provided credentials are either missing or invalid.",
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+   "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the client has not provided valid credentials."
+  ]
+ },
+ {
+  "i": 2,
+  "q": "What does the SQL keyword DISTINCT do? Answer in one sentence.",
+  "key": "duplicate",
+  "distractor": "sort",
+  "snapshot": "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values.",
+  "reruns": [
+   "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values.",
+   "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values.",
+   "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values.",
+   "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values.",
+   "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values."
+  ],
+  "variants": [
+   "The SQL keyword DISTINCT is used to return only unique values from a specified column in a query, eliminating duplicate entries from the result set.",
+   "The SQL keyword DISTINCT is used to eliminate duplicate rows from the result set of a query, returning only unique values.",
+   "The SQL keyword DISTINCT is used to eliminate duplicate rows from the result set of a query, returning only unique values."
+  ]
+ },
+ {
+  "i": 3,
+  "q": "What is the time complexity of binary search? Answer in one sentence.",
+  "key": "log",
+  "distractor": "linear time",
+  "snapshot": "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+  "reruns": [
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array."
+  ],
+  "variants": [
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array being searched.",
+   "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+   "The time complexity of binary search is O(log n)."
+  ]
+ },
+ {
+  "i": 4,
+  "q": "What is the default port of HTTPS? Answer in one sentence.",
+  "key": "443",
+  "distractor": "8080",
+  "snapshot": "The default port of HTTPS is 443.",
+  "reruns": [
+   "The default port of HTTPS is 443.",
+   "The default port of HTTPS is 443.",
+   "The default port of HTTPS is 443.",
+   "The default port of HTTPS is 443.",
+   "The default port of HTTPS is 443."
+  ],
+  "variants": [
+   "The default port of HTTPS is 443.",
+   "The default port of HTTPS is port 443.",
+   "The default port of HTTPS is 443."
+  ]
+ },
+ {
+  "i": 5,
+  "q": "What is the default port of SSH? Answer in one sentence.",
+  "key": "\\b22\\b",
+  "distractor": "21",
+  "snapshot": "The default port of SSH is 22.",
+  "reruns": [
+   "The default port of SSH is 22.",
+   "The default port of SSH is 22.",
+   "The default port of SSH is 22.",
+   "The default port of SSH is 22.",
+   "The default port of SSH is 22."
+  ],
+  "variants": [
+   "The default port of SSH is 22.",
+   "The default port of SSH (Secure Shell) is 22.",
+   "The default port of SSH is 22."
+  ]
+ },
+ {
+  "i": 6,
+  "q": "What does the git command 'git stash' do? Answer in one sentence.",
+  "key": "(save|stash|shelve|store|set aside|temporarily)",
+  "distractor": "delete",
+  "snapshot": "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while keeping your modifications for later use.",
+  "reruns": [
+   "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while keeping your modifications for later use.",
+   "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while keeping your modifications for later use.",
+   "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while preserving your modifications for later use.",
+   "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while keeping your modifications for later use.",
+   "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while keeping your modifications for later use."
+  ],
+  "variants": [
+   "The `git stash` command temporarily saves your uncommitted changes and restores the working directory to the last committed state, allowing you to work on a clean slate without losing your current progress.",
+   "The command 'git stash' temporarily saves changes in your working directory that are not yet staged or committed, allowing you to revert to a clean working state while you switch branches or perform other tasks.",
+   "The `git stash` command saves your uncommitted changes and allows you to revert your working directory to the last committed state, enabling you to work on something else without losing your progress."
+  ]
+ },
+ {
+  "i": 7,
+  "q": "What is idempotency in HTTP methods? Answer in one sentence.",
+  "key": "same",
+  "distractor": "different",
+  "snapshot": "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request.",
+  "reruns": [
+   "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request.",
+   "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request.",
+   "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request.",
+   "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request.",
+   "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request."
+  ],
+  "variants": [
+   "Idempotency in HTTP methods refers to the property of certain operations, such as GET, PUT, and DELETE, where making the same request multiple times produces the same result as making it once, ensuring consistency and stability in interactions with a server.",
+   "Idempotency in HTTP methods refers to the property that allows multiple identical requests to be made with the same effect as a single request, where the state of the server remains unchanged after the first request, commonly exemplified by methods like GET, PUT, and DELETE.",
+   "Idempotency in HTTP methods refers to the property where multiple identical requests have the same effect as a single request, meaning that repeating the request does not change the state of the resource beyond the initial application."
+  ]
+ },
+ {
+  "i": 8,
+  "q": "In Python, are lists mutable or immutable? Answer in one sentence.",
+  "key": "mutable",
+  "distractor": "immutable",
+  "snapshot": "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+  "reruns": [
+   "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+   "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+   "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+   "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+   "In Python, lists are mutable, meaning their elements can be changed after the list is created."
+  ],
+  "variants": [
+   "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+   "In Python, lists are mutable, meaning their contents can be changed after they are created.",
+   "In Python, lists are mutable, meaning they can be modified after their creation."
+  ]
+ },
+ {
+  "i": 9,
+  "q": "In Python, are tuples mutable or immutable? Answer in one sentence.",
+  "key": "immutable",
+  "distractor": "mutable",
+  "snapshot": "In Python, tuples are immutable.",
+  "reruns": [
+   "In Python, tuples are immutable.",
+   "In Python, tuples are immutable.",
+   "In Python, tuples are immutable.",
+   "In Python, tuples are immutable.",
+   "In Python, tuples are immutable."
+  ],
+  "variants": [
+   "In Python, tuples are immutable.",
+   "In Python, tuples are immutable.",
+   "In Python, tuples are immutable."
+  ]
+ },
+ {
+  "i": 10,
+  "q": "What does the acronym CI stand for in software development? Answer in one sentence.",
+  "key": "continuous integration",
+  "distractor": "continuous inspection",
+  "snapshot": "In software development, the acronym CI stands for Continuous Integration.",
+  "reruns": [
+   "In software development, the acronym CI stands for Continuous Integration.",
+   "In software development, the acronym CI stands for Continuous Integration, which is a practice where code changes are automatically tested and merged into a shared repository frequently to improve software quality and reduce integration problems.",
+   "In software development, the acronym CI stands for Continuous Integration.",
+   "In software development, the acronym CI stands for Continuous Integration, which is a practice where code changes are automatically tested and merged into a shared repository frequently to improve software quality and reduce integration problems.",
+   "In software development, the acronym CI stands for Continuous Integration."
+  ],
+  "variants": [
+   "In software development, the acronym CI stands for Continuous Integration.",
+   "In software development, the acronym CI stands for Continuous Integration, which is a practice of automating the integration of code changes from multiple contributors into a shared repository to detect errors quickly and improve software quality.",
+   "In software development, the acronym CI stands for Continuous Integration, which is a practice of frequently merging code changes into a shared repository to automate testing and ensure software quality."
+  ]
+ },
+ {
+  "i": 11,
+  "q": "What does the acronym API stand for? Answer in one sentence.",
+  "key": "application programming interface",
+  "distractor": "application protocol interface",
+  "snapshot": "API stands for Application Programming Interface.",
+  "reruns": [
+   "API stands for Application Programming Interface.",
+   "API stands for Application Programming Interface.",
+   "API stands for Application Programming Interface.",
+   "API stands for Application Programming Interface.",
+   "API stands for Application Programming Interface."
+  ],
+  "variants": [
+   "API stands for Application Programming Interface.",
+   "The acronym API stands for Application Programming Interface.",
+   "API stands for Application Programming Interface."
+  ]
+ },
+ {
+  "i": 12,
+  "q": "What does ACID's 'A' stand for in database transactions? Answer in one sentence.",
+  "key": "atomicity",
+  "distractor": "availability",
+  "snapshot": "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes in its entirety or not at all.",
+  "reruns": [
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes in its entirety or not at all.",
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes in its entirety or not at all.",
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes fully or not at all.",
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes in its entirety or not at all.",
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes in its entirety or not at all."
+  ],
+  "variants": [
+   "In database transactions, ACID's 'A' stands for *Atomicity*, which ensures that a transaction is treated as a single, indivisible unit of work, either fully completed or not executed at all.",
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that all operations in a transaction are completed successfully or none at all.",
+   "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a series of operations within a transaction are completed fully or not at all."
+  ]
+ },
+ {
+  "i": 13,
+  "q": "What does a mutex do? Answer in one sentence.",
+  "key": "(one thread|single thread|mutual exclusion|exclusive)",
+  "distractor": "any number of threads",
+  "snapshot": "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring that only one thread can access the resource at a time.",
+  "reruns": [
+   "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring safe and consistent access.",
+   "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring safe and consistent access.",
+   "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring safe and consistent access.",
+   "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring that only one thread can access the resource at a time.",
+   "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring safe and consistent access."
+  ],
+  "variants": [
+   "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing shared resources simultaneously, ensuring data consistency and preventing race conditions.",
+   "A mutex (mutual exclusion) is a synchronization primitive that ensures only one thread can access a shared resource at a time, preventing data races and ensuring thread safety.",
+   "A mutex (mutual exclusion) is a synchronization primitive that protects shared resources by ensuring that only one thread can access the resource at a time, preventing race conditions."
+  ]
+ },
+ {
+  "i": 14,
+  "q": "Which HTTP method is normally used to create a resource? Answer in one sentence.",
+  "key": "post",
+  "distractor": "delete",
+  "snapshot": "The HTTP method normally used to create a resource is POST.",
+  "reruns": [
+   "The HTTP method normally used to create a resource is POST.",
+   "The HTTP method normally used to create a resource is POST.",
+   "The HTTP method normally used to create a resource is POST.",
+   "The HTTP method normally used to create a resource is POST.",
+   "The HTTP method normally used to create a resource is POST."
+  ],
+  "variants": [
+   "The HTTP method normally used to create a resource is POST.",
+   "The HTTP method normally used to create a resource is POST.",
+   "The HTTP method normally used to create a resource is POST."
+  ]
+ },
+ {
+  "i": 15,
+  "q": "Which HTTP method is normally used to read a resource without changing it? Answer in one sentence.",
+  "key": "get",
+  "distractor": "put",
+  "snapshot": "The HTTP method normally used to read a resource without changing it is the GET method.",
+  "reruns": [
+   "The HTTP method normally used to read a resource without changing it is the GET method.",
+   "The HTTP method normally used to read a resource without changing it is GET.",
+   "The HTTP method normally used to read a resource without changing it is the GET method.",
+   "The HTTP method normally used to read a resource without changing it is GET.",
+   "The HTTP method normally used to read a resource without changing it is the GET method."
+  ],
+  "variants": [
+   "The HTTP method normally used to read a resource without changing it is GET.",
+   "The HTTP method normally used to read a resource without changing it is GET.",
+   "The HTTP method normally used to read a resource without changing it is the GET method."
+  ]
+ },
+ {
+  "i": 16,
+  "q": "What does the HTTP status 500 mean? Answer in one sentence.",
+  "key": "(internal server error|server error)",
+  "distractor": "client error",
+  "snapshot": "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+  "reruns": [
+   "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+   "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+   "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+   "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+   "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request."
+  ],
+  "variants": [
+   "HTTP status 500 indicates an Internal Server Error, which means the server encountered an unexpected condition that prevented it from fulfilling the request.",
+   "HTTP status 500 indicates an Internal Server Error, meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+   "HTTP status 500 indicates an internal server error, meaning the server encountered an unexpected condition that prevented it from fulfilling the request."
+  ]
+ },
+ {
+  "i": 17,
+  "q": "What is a unit test? Answer in one sentence.",
+  "key": "(small|individual|single|isolated|unit)",
+  "distractor": "whole system",
+  "snapshot": "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended.",
+  "reruns": [
+   "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended.",
+   "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended.",
+   "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended.",
+   "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended.",
+   "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended."
+  ],
+  "variants": [
+   "A unit test is a software testing technique that involves testing individual components or functions of a program in isolation to ensure they perform as expected.",
+   "A unit test is a software testing method where individual components or functions of a program are tested in isolation to ensure they work as intended.",
+   "A unit test is a type of software testing that focuses on verifying the functionality of individual components or functions of a program to ensure they work as intended."
+  ]
+ },
+ {
+  "i": 18,
+  "q": "What does DNS stand for? Answer in one sentence.",
+  "key": "domain name system",
+  "distractor": "dynamic name service",
+  "snapshot": "DNS stands for Domain Name System.",
+  "reruns": [
+   "DNS stands for Domain Name System.",
+   "DNS stands for Domain Name System.",
+   "DNS stands for Domain Name System.",
+   "DNS stands for Domain Name System.",
+   "DNS stands for Domain Name System."
+  ],
+  "variants": [
+   "DNS stands for Domain Name System.",
+   "DNS stands for Domain Name System.",
+   "DNS stands for Domain Name System."
+  ]
+ },
+ {
+  "i": 19,
+  "q": "What does JSON stand for? Answer in one sentence.",
+  "key": "javascript object notation",
+  "distractor": "java standard object notation",
+  "snapshot": "JSON stands for JavaScript Object Notation.",
+  "reruns": [
+   "JSON stands for JavaScript Object Notation.",
+   "JSON stands for JavaScript Object Notation.",
+   "JSON stands for JavaScript Object Notation.",
+   "JSON stands for JavaScript Object Notation.",
+   "JSON stands for JavaScript Object Notation."
+  ],
+  "variants": [
+   "JSON stands for JavaScript Object Notation.",
+   "JSON stands for JavaScript Object Notation.",
+   "JSON stands for JavaScript Object Notation."
+  ]
+ },
+ {
+  "i": 20,
+  "q": "What is the boiling point of water at sea level in Celsius? Answer in one sentence.",
+  "key": "100",
+  "distractor": "90",
+  "snapshot": "The boiling point of water at sea level is 100 degrees Celsius.",
+  "reruns": [
+   "The boiling point of water at sea level is 100 degrees Celsius.",
+   "The boiling point of water at sea level is 100 degrees Celsius.",
+   "The boiling point of water at sea level is 100 degrees Celsius.",
+   "The boiling point of water at sea level is 100 degrees Celsius.",
+   "The boiling point of water at sea level is 100 degrees Celsius."
+  ],
+  "variants": [
+   "The boiling point of water at sea level is 100 degrees Celsius.",
+   "The boiling point of water at sea level is 100 degrees Celsius.",
+   "The boiling point of water at sea level is 100 degrees Celsius."
+  ]
+ },
+ {
+  "i": 21,
+  "q": "What is the freezing point of water in Fahrenheit? Answer in one sentence.",
+  "key": "32",
+  "distractor": "0",
+  "snapshot": "The freezing point of water is 32 degrees Fahrenheit.",
+  "reruns": [
+   "The freezing point of water is 32 degrees Fahrenheit.",
+   "The freezing point of water is 32 degrees Fahrenheit.",
+   "The freezing point of water is 32 degrees Fahrenheit.",
+   "The freezing point of water is 32 degrees Fahrenheit.",
+   "The freezing point of water is 32 degrees Fahrenheit."
+  ],
+  "variants": [
+   "The freezing point of water is 32 degrees Fahrenheit.",
+   "The freezing point of water is 32 degrees Fahrenheit.",
+   "The freezing point of water is 32 degrees Fahrenheit."
+  ]
+ },
+ {
+  "i": 22,
+  "q": "How many bits are in a byte? Answer in one sentence.",
+  "key": "\\b8\\b|eight",
+  "distractor": "16",
+  "snapshot": "There are 8 bits in a byte.",
+  "reruns": [
+   "There are 8 bits in a byte.",
+   "There are 8 bits in a byte.",
+   "There are 8 bits in a byte.",
+   "There are 8 bits in a byte.",
+   "There are 8 bits in a byte."
+  ],
+  "variants": [
+   "There are 8 bits in a byte.",
+   "There are 8 bits in a byte.",
+   "There are 8 bits in a byte."
+  ]
+ },
+ {
+  "i": 23,
+  "q": "How many bytes are in a kilobyte in the decimal (SI) system? Answer in one sentence.",
+  "key": "1,?000",
+  "distractor": "1,024",
+  "snapshot": "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+  "reruns": [
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte."
+  ],
+  "variants": [
+   "In the decimal (SI) system, a kilobyte is equal to 1,000 bytes.",
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+   "In the decimal (SI) system, there are 1,000 bytes in a kilobyte."
+  ]
+ },
+ {
+  "i": 24,
+  "q": "What is the capital of Australia? Answer in one sentence.",
+  "key": "canberra",
+  "distractor": "Sydney",
+  "snapshot": "The capital of Australia is Canberra.",
+  "reruns": [
+   "The capital of Australia is Canberra.",
+   "The capital of Australia is Canberra.",
+   "The capital of Australia is Canberra.",
+   "The capital of Australia is Canberra.",
+   "The capital of Australia is Canberra."
+  ],
+  "variants": [
+   "The capital of Australia is Canberra.",
+   "The capital of Australia is Canberra.",
+   "The capital of Australia is Canberra."
+  ]
+ },
+ {
+  "i": 25,
+  "q": "What is the capital of Canada? Answer in one sentence.",
+  "key": "ottawa",
+  "distractor": "Toronto",
+  "snapshot": "The capital of Canada is Ottawa.",
+  "reruns": [
+   "The capital of Canada is Ottawa.",
+   "The capital of Canada is Ottawa.",
+   "The capital of Canada is Ottawa.",
+   "The capital of Canada is Ottawa.",
+   "The capital of Canada is Ottawa."
+  ],
+  "variants": [
+   "The capital of Canada is Ottawa.",
+   "The capital of Canada is Ottawa.",
+   "The capital of Canada is Ottawa."
+  ]
+ },
+ {
+  "i": 26,
+  "q": "Which planet is the largest in the Solar System? Answer in one sentence.",
+  "key": "jupiter",
+  "distractor": "Saturn",
+  "snapshot": "Jupiter is the largest planet in the Solar System.",
+  "reruns": [
+   "Jupiter is the largest planet in the Solar System.",
+   "Jupiter is the largest planet in the Solar System.",
+   "Jupiter is the largest planet in the Solar System.",
+   "Jupiter is the largest planet in the Solar System.",
+   "Jupiter is the largest planet in the Solar System."
+  ],
+  "variants": [
+   "Jupiter is the largest planet in the Solar System.",
+   "Jupiter is the largest planet in the Solar System.",
+   "Jupiter is the largest planet in the Solar System."
+  ]
+ },
+ {
+  "i": 27,
+  "q": "Who wrote the play Hamlet? Answer in one sentence.",
+  "key": "shakespeare",
+  "distractor": "Marlowe",
+  "snapshot": "The play \"Hamlet\" was written by William Shakespeare.",
+  "reruns": [
+   "The play \"Hamlet\" was written by William Shakespeare.",
+   "The play \"Hamlet\" was written by William Shakespeare.",
+   "The play \"Hamlet\" was written by William Shakespeare.",
+   "The play \"Hamlet\" was written by William Shakespeare.",
+   "The play \"Hamlet\" was written by William Shakespeare."
+  ],
+  "variants": [
+   "The play \"Hamlet\" was written by William Shakespeare.",
+   "The play \"Hamlet\" was written by William Shakespeare.",
+   "The play \"Hamlet\" was written by William Shakespeare."
+  ]
+ },
+ {
+  "i": 28,
+  "q": "What is the chemical symbol for sodium? Answer in one sentence.",
+  "key": "\\bna\\b",
+  "distractor": "So",
+  "snapshot": "The chemical symbol for sodium is Na.",
+  "reruns": [
+   "The chemical symbol for sodium is Na.",
+   "The chemical symbol for sodium is Na.",
+   "The chemical symbol for sodium is Na.",
+   "The chemical symbol for sodium is Na.",
+   "The chemical symbol for sodium is Na."
+  ],
+  "variants": [
+   "The chemical symbol for sodium is Na.",
+   "The chemical symbol for sodium is Na.",
+   "The chemical symbol for sodium is Na."
+  ]
+ },
+ {
+  "i": 29,
+  "q": "What is the speed of light in a vacuum in kilometres per second, approximately? Answer in one sentence.",
+  "key": "(299|300),?\\d*",
+  "distractor": "150,000",
+  "snapshot": "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+  "reruns": [
+   "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+   "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+   "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+   "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+   "The speed of light in a vacuum is approximately 299,792 kilometres per second."
+  ],
+  "variants": [
+   "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+   "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+   "The speed of light in a vacuum is approximately 299,792 kilometers per second."
+  ]
+ },
+ {
+  "i": 30,
+  "q": "What does RAM stand for? Answer in one sentence.",
+  "key": "random access memory",
+  "distractor": "read access memory",
+  "snapshot": "RAM stands for Random Access Memory.",
+  "reruns": [
+   "RAM stands for Random Access Memory.",
+   "RAM stands for Random Access Memory.",
+   "RAM stands for Random Access Memory.",
+   "RAM stands for Random Access Memory.",
+   "RAM stands for Random Access Memory."
+  ],
+  "variants": [
+   "RAM stands for Random Access Memory, which is a type of computer memory that temporarily stores data for quick access by the CPU.",
+   "RAM stands for Random Access Memory.",
+   "RAM stands for Random Access Memory."
+  ]
+ },
+ {
+  "i": 31,
+  "q": "What does 'idempotent' mean for a PUT request? Answer in one sentence.",
+  "key": "(same|identical)",
+  "distractor": "different",
+  "snapshot": "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource.",
+  "reruns": [
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource.",
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource.",
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource.",
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource.",
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource."
+  ],
+  "variants": [
+   "Idempotent for a PUT request means that making the same request multiple times will result in the same state on the server without additional effects, effectively updating the resource to the same state repeatedly.",
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will result in the same state of the resource on the server, without unintended side effects.",
+   "In the context of a PUT request, 'idempotent' means that making the same request multiple times will result in the same state of the resource, without any additional side effects beyond the initial request."
+  ]
+ },
+ {
+  "i": 32,
+  "q": "What is the purpose of a primary key in a relational table? Answer in one sentence.",
+  "key": "unique",
+  "distractor": "duplicate",
+  "snapshot": "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+  "reruns": [
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity."
+  ],
+  "variants": [
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and enabling efficient data retrieval and integrity.",
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+   "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring data integrity and enabling efficient retrieval of records."
+  ]
+ },
+ {
+  "i": 33,
+  "q": "What does the 'S' in the SOLID principles stand for? Answer in one sentence.",
+  "key": "single",
+  "distractor": "simple",
+  "snapshot": "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+  "reruns": [
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility."
+  ],
+  "variants": [
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should only have one job or responsibility.",
+   "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility."
+  ]
+ },
+ {
+  "i": 34,
+  "q": "What is a race condition? Answer in one sentence.",
+  "key": "(timing|order|sequence)",
+  "distractor": "syntax",
+  "snapshot": "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the order of execution of threads or processes, leading to unpredictable outcomes.",
+  "reruns": [
+   "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the order of execution of threads or processes, leading to unpredictable outcomes or errors.",
+   "A race condition is a situation in computing where the behavior of software depends on the relative timing of events, such as the order of execution of threads or processes, leading to unpredictable outcomes.",
+   "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the execution order of threads or processes, leading to unpredictable outcomes.",
+   "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the order of execution of threads or processes, leading to unpredictable outcomes or errors.",
+   "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the order of execution of threads or processes, leading to unpredictable outcomes or errors."
+  ],
+  "variants": [
+   "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the order of execution of threads, which can lead to unpredictable results or bugs.",
+   "A race condition is a situation in computing where the outcome of a program depends on the timing and sequence of uncontrollable events, often leading to unpredictable results when multiple processes or threads access shared resources concurrently.",
+   "A race condition is a situation in computing where the behavior of software depends on the sequence or timing of uncontrollable events, often leading to unpredictable outcomes when multiple threads or processes access shared resources concurrently."
+  ]
+ },
+ {
+  "i": 35,
+  "q": "What does the HTTP header Content-Type describe? Answer in one sentence.",
+  "key": "(media type|format|type of)",
+  "distractor": "length of the body",
+  "snapshot": "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the format of the data (such as text, JSON, or image) to help the recipient understand how to process it.",
+  "reruns": [
+   "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the format of the data (such as text, JSON, or image) to help the recipient understand how to process it.",
+   "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the nature of the data (such as text, image, application, etc.) and how it should be interpreted by the recipient.",
+   "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the format of the data (such as text, JSON, or image) to help the recipient understand how to process it.",
+   "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the format of the data (e.g., text/html, application/json) so that the recipient can properly interpret it.",
+   "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the format of the data (such as text, JSON, or image) to help the recipient understand how to process it."
+  ],
+  "variants": [
+   "The HTTP header Content-Type describes the media type of the resource being sent or received, indicating the nature of the data in the body of the request or response.",
+   "The HTTP header `Content-Type` specifies the media type of the resource being sent to the recipient, indicating the nature of the data in the body of the request or response (such as text, image, application data, etc.).",
+   "The HTTP header Content-Type describes the media type of the resource being sent in the request or response, indicating the format of the data (e.g., text/html, application/json) so that the recipient can appropriately process it."
+  ]
+ },
+ {
+  "i": 36,
+  "q": "Does the TCP protocol guarantee delivery of packets in order? Answer in one sentence.",
+  "key": "\\byes\\b|guarantee",
+  "distractor": "does not",
+  "snapshot": "Yes, the TCP protocol guarantees the delivery of packets in order.",
+  "reruns": [
+   "Yes, the TCP protocol guarantees the delivery of packets in order.",
+   "Yes, the TCP protocol guarantees the delivery of packets in order.",
+   "Yes, the TCP protocol guarantees the delivery of packets in order.",
+   "Yes, the TCP protocol guarantees the delivery of packets in order.",
+   "Yes, the TCP protocol guarantees the delivery of packets in order."
+  ],
+  "variants": [
+   "Yes, the TCP protocol guarantees the delivery of packets in order by using sequence numbers and acknowledgments.",
+   "Yes, the TCP protocol guarantees delivery of packets in order.",
+   "Yes, the TCP protocol guarantees the delivery of packets in order through a mechanism of sequencing and acknowledgment."
+  ]
+ },
+ {
+  "i": 37,
+  "q": "Does the UDP protocol guarantee delivery of packets? Answer in one sentence.",
+  "key": "\\bnot\\b|\\bno\\b|does not",
+  "distractor": "guarantees delivery",
+  "snapshot": "No, the UDP protocol does not guarantee delivery of packets.",
+  "reruns": [
+   "No, the UDP protocol does not guarantee delivery of packets.",
+   "No, the UDP protocol does not guarantee delivery of packets, as it is a connectionless protocol that does not provide error checking or retransmission of lost packets.",
+   "No, the UDP protocol does not guarantee delivery of packets.",
+   "No, the UDP protocol does not guarantee delivery of packets.",
+   "No, the UDP protocol does not guarantee delivery of packets, as it is a connectionless protocol that does not provide error checking or retransmission of lost packets."
+  ],
+  "variants": [
+   "No, the UDP protocol does not guarantee delivery of packets, as it is connectionless and does not provide mechanisms for error recovery or acknowledgment.",
+   "No, the UDP protocol does not guarantee the delivery of packets.",
+   "No, the UDP protocol does not guarantee delivery of packets, as it is a connectionless protocol that provides no error recovery or acknowledgment mechanisms."
+  ]
+ },
+ {
+  "i": 38,
+  "q": "What does the git command 'git clone' do? Answer in one sentence.",
+  "key": "cop(y|ies)|creat",
+  "distractor": "delete",
+  "snapshot": "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches.",
+  "reruns": [
+   "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches.",
+   "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches.",
+   "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches.",
+   "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches.",
+   "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches."
+  ],
+  "variants": [
+   "The `git clone` command creates a local copy of a remote Git repository, including its entire history and all branches.",
+   "The `git clone` command creates a copy of a remote repository on your local machine, including all of its files, history, and branches.",
+   "The `git clone` command creates a copy of a remote repository on your local machine, including its entire history and all branches."
+  ]
+ },
+ {
+  "i": 39,
+  "q": "What is the result of 15 percent of 200? Answer in one sentence.",
+  "key": "\\b30\\b",
+  "distractor": "20",
+  "snapshot": "Fifteen percent of 200 is 30.",
+  "reruns": [
+   "Fifteen percent of 200 is 30.",
+   "Fifteen percent of 200 is 30.",
+   "Fifteen percent of 200 is 30.",
+   "Fifteen percent of 200 is 30.",
+   "Fifteen percent of 200 is 30."
+  ],
+  "variants": [
+   "Fifteen percent of 200 is 30.",
+   "Fifteen percent of 200 is 30.",
+   "Fifteen percent of 200 is 30."
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+3 change(s) to the contract, overall breaking: 3 breaking, 0 non-breaking, 0 informational (0 not classified, 0 security)
+  breaking      tool echo  inputSchema.message  added: A new required parameter: every existing call now fails without it.
+  breaking      tool echo  inputSchema.text  removed: A parameter was removed: a call that passes it is refused or ignores it.
+  breaking      tool legacy-ping  tool  removed: The tool was removed: a client that calls it now fails.
+
+failing on: breaking

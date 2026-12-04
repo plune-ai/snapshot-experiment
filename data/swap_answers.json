@@ -1,0 +1,1202 @@
+[
+ {
+  "type": "S",
+  "q": "What does HTTP status 404 mean? Answer in one sentence.",
+  "key": "not found",
+  "A": "HTTP status 404 means that the requested resource could not be found on the server.",
+  "B1": "HTTP status 404, also known as \"Not Found,\" indicates that the requested resource or webpage does not exist on the server or has been moved to a different location.",
+  "B2": "The HTTP status code 404 means \"Not Found\"."
+ },
+ {
+  "type": "S",
+  "q": "What does HTTP status 401 mean? Answer in one sentence.",
+  "key": "unauthori[sz]ed",
+  "A": "HTTP status 401 means \"Unauthorized,\" indicating that the request requires user authentication and the provided credentials are missing or invalid.",
+  "B1": "HTTP status 401, also known as \"Unauthorized,\" indicates that the client's credentials (such as username and password) are invalid or missing, preventing access to a protected resource.",
+  "B2": "HTTP status 401 means \"Unauthorized\"."
+ },
+ {
+  "type": "S",
+  "q": "What does the SQL keyword DISTINCT do? Answer in one sentence.",
+  "key": "duplicate",
+  "A": "The SQL keyword DISTINCT is used to remove duplicate rows from the result set of a query, returning only unique values.",
+  "B1": "The SQL keyword DISTINCT is used to remove duplicate rows from a query result, returning only unique combinations of values.",
+  "B2": "The SQL keyword DISTINCT eliminates duplicate rows in a result set."
+ },
+ {
+  "type": "S",
+  "q": "What is the time complexity of binary search? Answer in one sentence.",
+  "key": "log",
+  "A": "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array.",
+  "B1": "The time complexity of binary search is O(log n), where n is the number of elements in the sorted array being searched.",
+  "B2": "The time complexity of binary search is O(log n)."
+ },
+ {
+  "type": "S",
+  "q": "What is the default port of HTTPS? Answer in one sentence.",
+  "key": "443",
+  "A": "The default port of HTTPS is 443.",
+  "B1": "The default port for HTTPS is 443.",
+  "B2": "The default port for HTTPS is 443."
+ },
+ {
+  "type": "S",
+  "q": "What is the default port of SSH? Answer in one sentence.",
+  "key": "\\b22\\b",
+  "A": "The default port of SSH is 22.",
+  "B1": "The default port of SSH is 22.",
+  "B2": "The default port of SSH is 22."
+ },
+ {
+  "type": "S",
+  "q": "What does the git command 'git stash' do? Answer in one sentence.",
+  "key": "(save|stash|shelve|store|set aside|temporarily)",
+  "A": "The `git stash` command temporarily saves changes in your working directory that are not yet committed, allowing you to revert to a clean working state while preserving your modifications for later use.",
+  "B1": "The 'git stash' command temporarily saves changes made to the working directory, allowing you to switch to a different branch or commit without committing the changes, and then reapply them later.",
+  "B2": "'git stash' temporarily stores modified or untracked files, allowing you to switch branches without committing changes."
+ },
+ {
+  "type": "S",
+  "q": "What is idempotency in HTTP methods? Answer in one sentence.",
+  "key": "same",
+  "A": "Idempotency in HTTP methods refers to the property that making multiple identical requests has the same effect as making a single request, meaning the state of the server remains unchanged after the first request.",
+  "B1": "Idempotency in HTTP methods refers to the property of an operation being able to be safely repeated without causing unintended side effects or changing the result, typically achieved with methods like GET, HEAD, PUT, and DELETE.",
+  "B2": "Idempotency in HTTP methods means that multiple identical requests have the same effect as making a single request."
+ },
+ {
+  "type": "S",
+  "q": "In Python, are lists mutable or immutable? Answer in one sentence.",
+  "key": "mutable",
+  "A": "In Python, lists are mutable, meaning their elements can be changed after the list is created.",
+  "B1": "In Python, lists are mutable, meaning their contents can be modified after creation.",
+  "B2": "Lists in Python are mutable."
+ },
+ {
+  "type": "S",
+  "q": "In Python, are tuples mutable or immutable? Answer in one sentence.",
+  "key": "immutable",
+  "A": "In Python, tuples are immutable.",
+  "B1": "In Python, tuples are immutable, meaning their contents cannot be modified after they are created.",
+  "B2": "Tuples are immutable in Python."
+ },
+ {
+  "type": "S",
+  "q": "What does the acronym CI stand for in software development? Answer in one sentence.",
+  "key": "continuous integration",
+  "A": "In software development, the acronym CI stands for Continuous Integration.",
+  "B1": "In software development, CI stands for Continuous Integration, which is a practice that involves automatically building, testing, and validating software code changes as they are committed to a repository.",
+  "B2": "CI stands for Continuous Integration in software development."
+ },
+ {
+  "type": "S",
+  "q": "What does the acronym API stand for? Answer in one sentence.",
+  "key": "application programming interface",
+  "A": "API stands for Application Programming Interface.",
+  "B1": "API stands for Application Programming Interface, which is a set of defined rules that enables different software systems to communicate with each other.",
+  "B2": "API stands for Application Programming Interface."
+ },
+ {
+  "type": "S",
+  "q": "What does ACID's 'A' stand for in database transactions? Answer in one sentence.",
+  "key": "atomicity",
+  "A": "In database transactions, ACID's 'A' stands for \"Atomicity,\" which ensures that a transaction is treated as a single, indivisible unit of work that either completes in its entirety or not at all.",
+  "B1": "In database transactions, the 'A' in ACID stands for Atomicity, which ensures that a transaction is treated as a single, indivisible unit of work.",
+  "B2": "\"Atomic\""
+ },
+ {
+  "type": "S",
+  "q": "What does a mutex do? Answer in one sentence.",
+  "key": "(one thread|single thread|mutual exclusion|exclusive)",
+  "A": "A mutex (mutual exclusion) is a synchronization primitive that prevents multiple threads from accessing a shared resource simultaneously, ensuring safe and consistent access.",
+  "B1": "A mutex (short for \"mutual exclusion\") is a synchronization mechanism that allows only one thread to access a shared resource at a time, preventing other threads from accessing it simultaneously.",
+  "B2": "A mutex (mutual exclusion object) ensures that only one thread can access a shared resource at a time."
+ },
+ {
+  "type": "S",
+  "q": "Which HTTP method is normally used to create a resource? Answer in one sentence.",
+  "key": "post",
+  "A": "The HTTP method normally used to create a resource is POST.",
+  "B1": "The HTTP method normally used to create a resource is POST.",
+  "B2": "POST"
+ },
+ {
+  "type": "S",
+  "q": "Which HTTP method is normally used to read a resource without changing it? Answer in one sentence.",
+  "key": "get",
+  "A": "The HTTP method normally used to read a resource without changing it is the GET method.",
+  "B1": "The HTTP method normally used to read a resource without changing it is GET.",
+  "B2": "The HTTP method used to read a resource without changing it is GET."
+ },
+ {
+  "type": "S",
+  "q": "What does the HTTP status 500 mean? Answer in one sentence.",
+  "key": "(internal server error|server error)",
+  "A": "HTTP status 500 indicates an \"Internal Server Error,\" meaning that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+  "B1": "The HTTP status 500, also known as an Internal Server Error, indicates that the server encountered an unexpected condition that prevented it from fulfilling the request.",
+  "B2": "The HTTP status code 500 indicates an internal server error."
+ },
+ {
+  "type": "S",
+  "q": "What is a unit test? Answer in one sentence.",
+  "key": "(small|individual|single|isolated|unit)",
+  "A": "A unit test is a software testing method that involves testing individual components or functions of a program in isolation to ensure they work as intended.",
+  "B1": "A unit test is a small, isolated test that verifies a specific piece of code, such as a function or method, to ensure it behaves as expected under various conditions.",
+  "B2": "A unit test is a software testing method that verifies the correctness of individual software components."
+ },
+ {
+  "type": "S",
+  "q": "What does DNS stand for? Answer in one sentence.",
+  "key": "domain name system",
+  "A": "DNS stands for Domain Name System.",
+  "B1": "DNS stands for Domain Name System, which is a system that translates human-readable domain names into IP addresses that computers can understand.",
+  "B2": "DNS stands for Domain Name System."
+ },
+ {
+  "type": "S",
+  "q": "What does JSON stand for? Answer in one sentence.",
+  "key": "javascript object notation",
+  "A": "JSON stands for JavaScript Object Notation.",
+  "B1": "JSON stands for JavaScript Object Notation, a lightweight data interchange format used for exchanging data between web servers, web applications, and mobile applications.",
+  "B2": "JSON stands for JavaScript Object Notation."
+ },
+ {
+  "type": "S",
+  "q": "What is the boiling point of water at sea level in Celsius? Answer in one sentence.",
+  "key": "100",
+  "A": "The boiling point of water at sea level is 100 degrees Celsius.",
+  "B1": "The boiling point of water at sea level is 100 degrees Celsius.",
+  "B2": "The boiling point of water at sea level is 100 degrees Celsius."
+ },
+ {
+  "type": "S",
+  "q": "What is the freezing point of water in Fahrenheit? Answer in one sentence.",
+  "key": "32",
+  "A": "The freezing point of water is 32 degrees Fahrenheit.",
+  "B1": "The freezing point of water is 32 degrees Fahrenheit.",
+  "B2": "The freezing point of water in Fahrenheit is 32°F."
+ },
+ {
+  "type": "S",
+  "q": "How many bits are in a byte? Answer in one sentence.",
+  "key": "\\b8\\b|eight",
+  "A": "There are 8 bits in a byte.",
+  "B1": "A byte consists of 8 bits.",
+  "B2": "8 bits."
+ },
+ {
+  "type": "S",
+  "q": "How many bytes are in a kilobyte in the decimal (SI) system? Answer in one sentence.",
+  "key": "1,?000",
+  "A": "In the decimal (SI) system, there are 1,000 bytes in a kilobyte.",
+  "B1": "In the decimal (SI) system, a kilobyte is equal to 1,000 bytes.",
+  "B2": "A kilobyte in the decimal (SI) system is equal to 1024 bytes."
+ },
+ {
+  "type": "S",
+  "q": "What is the capital of Australia? Answer in one sentence.",
+  "key": "canberra",
+  "A": "The capital of Australia is Canberra.",
+  "B1": "The capital of Australia is Canberra.",
+  "B2": "The capital of Australia is Canberra."
+ },
+ {
+  "type": "S",
+  "q": "What is the capital of Canada? Answer in one sentence.",
+  "key": "ottawa",
+  "A": "The capital of Canada is Ottawa.",
+  "B1": "The capital of Canada is Ottawa.",
+  "B2": "The capital of Canada is Ottawa."
+ },
+ {
+  "type": "S",
+  "q": "Which planet is the largest in the Solar System? Answer in one sentence.",
+  "key": "jupiter",
+  "A": "Jupiter is the largest planet in the Solar System.",
+  "B1": "Jupiter is the largest planet in the Solar System, with a diameter of approximately 142,984 kilometers (88,846 miles).",
+  "B2": "Jupiter is the largest planet in the Solar System."
+ },
+ {
+  "type": "S",
+  "q": "Who wrote the play Hamlet? Answer in one sentence.",
+  "key": "shakespeare",
+  "A": "The play \"Hamlet\" was written by William Shakespeare.",
+  "B1": "The play Hamlet was written by the renowned English playwright William Shakespeare.",
+  "B2": "William Shakespeare wrote the play Hamlet."
+ },
+ {
+  "type": "S",
+  "q": "What is the chemical symbol for sodium? Answer in one sentence.",
+  "key": "\\bna\\b",
+  "A": "The chemical symbol for sodium is Na.",
+  "B1": "The chemical symbol for sodium is Na, derived from the Latin word \"natrium.\"",
+  "B2": "The chemical symbol for sodium is Na."
+ },
+ {
+  "type": "S",
+  "q": "What is the speed of light in a vacuum in kilometres per second, approximately? Answer in one sentence.",
+  "key": "(299|300),?\\d*",
+  "A": "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+  "B1": "The speed of light in a vacuum is approximately 299,792 kilometres per second.",
+  "B2": "The speed of light in a vacuum is approximately 299,792 kilometres per second."
+ },
+ {
+  "type": "S",
+  "q": "What does RAM stand for? Answer in one sentence.",
+  "key": "random access memory",
+  "A": "RAM stands for Random Access Memory.",
+  "B1": "RAM stands for Random Access Memory, which is a type of computer storage that temporarily holds data and applications while a computer is running.",
+  "B2": "RAM stands for Random Access Memory."
+ },
+ {
+  "type": "S",
+  "q": "What does 'idempotent' mean for a PUT request? Answer in one sentence.",
+  "key": "(same|identical)",
+  "A": "In the context of a PUT request, 'idempotent' means that making the same request multiple times will produce the same result as making it once, without causing any additional changes to the resource.",
+  "B1": "For a PUT request, \"idempotent\" means that making the same request multiple times has the same effect as making it once, without causing unintended side effects or changes.",
+  "B2": "An idempotent PUT request has the same effect as making it once, regardless of how many times it's sent."
+ },
+ {
+  "type": "S",
+  "q": "What is the purpose of a primary key in a relational table? Answer in one sentence.",
+  "key": "unique",
+  "A": "The purpose of a primary key in a relational table is to uniquely identify each record in the table, ensuring that no two rows have the same key value and facilitating efficient data retrieval and integrity.",
+  "B1": "The primary key in a relational table serves as a unique identifier for each record, allowing for efficient data retrieval, insertion, and modification by distinguishing one row from another.",
+  "B2": "A primary key uniquely identifies each record in a relational table."
+ },
+ {
+  "type": "S",
+  "q": "What does the 'S' in the SOLID principles stand for? Answer in one sentence.",
+  "key": "single",
+  "A": "The 'S' in the SOLID principles stands for the Single Responsibility Principle, which states that a class should have only one reason to change, meaning it should have only one job or responsibility.",
+  "B1": "The 'S' in SOLID principles stands for Single Responsibility, which means a class should have only one reason to change.",
+  "B2": "The 'S' in SOLID principles stands for Single Responsibility Principle."
+ },
+ {
+  "type": "S",
+  "q": "What is a race condition? Answer in one sentence.",
+  "key": "(timing|order|sequence)",
+  "A": "A race condition is a situation in computing where the behavior of a software system depends on the relative timing of events, such as the execution order of threads or processes, leading to unpredictable outcomes or errors.",
+  "B1": "A race condition is a situation in which the outcome of a program depends on the relative timing of two or more events or threads, leading to unpredictable behavior or incorrect results.",
+  "B2": "A race condition is a concurrency issue where multiple threads access and manipulate shared data simultaneously, leading to unexpected results."
+ },
+ {
+  "type": "S",
+  "q": "What does the HTTP header Content-Type describe? Answer in one sentence.",
+  "key": "(media type|format|type of)",
+  "A": "The HTTP header Content-Type describes the media type of the resource being sent or received, indicating the nature of the data (such as text, image, application, etc.) and how it should be processed by the recipient.",
+  "B1": "The HTTP header \"Content-Type\" describes the format or type of data being sent in the request or response body, such as text, image, or JSON.",
+  "B2": "The HTTP header Content-Type describes the format of data being sent or received."
+ },
+ {
+  "type": "S",
+  "q": "Does the TCP protocol guarantee delivery of packets in order? Answer in one sentence.",
+  "key": "\\byes\\b|guarantee",
+  "A": "Yes, the TCP protocol guarantees the delivery of packets in order.",
+  "B1": "The TCP protocol guarantees delivery of packets in order, as it uses sequence numbers and acknowledgments to ensure that packets are reassembled in the correct order at the receiving end.",
+  "B2": "No, TCP does not guarantee delivery of packets in order."
+ },
+ {
+  "type": "S",
+  "q": "Does the UDP protocol guarantee delivery of packets? Answer in one sentence.",
+  "key": "\\bnot\\b|\\bno\\b|does not",
+  "A": "No, the UDP protocol does not guarantee delivery of packets, as it is a connectionless protocol that does not provide error checking or retransmission of lost packets.",
+  "B1": "No, the UDP (User Datagram Protocol) protocol does not guarantee delivery of packets, as it is a connectionless protocol that does not provide error-checking or retransmission of lost or corrupted packets.",
+  "B2": "No, UDP does not guarantee packet delivery."
+ },
+ {
+  "type": "S",
+  "q": "What does the git command 'git clone' do? Answer in one sentence.",
+  "key": "cop(y|ies)|creat",
+  "A": "The `git clone` command creates a copy of a remote Git repository on your local machine, including all its files, history, and branches.",
+  "B1": "The 'git clone' command creates a local copy of a Git repository from a remote repository, including all its branches, tags, and commit history.",
+  "B2": "'git clone' creates a local copy of a remote repository."
+ },
+ {
+  "type": "S",
+  "q": "What is the result of 15 percent of 200? Answer in one sentence.",
+  "key": "\\b30\\b",
+  "A": "Fifteen percent of 200 is 30.",
+  "B1": "15 percent of 200 is 0.15 * 200 = 30.",
+  "B2": "The result of 15 percent of 200 is 30."
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 9032 was shipped on 2026-01-12 to Kyiv by UPS for 371.64 EUR.",
+  "truth": {
+   "order_id": 9032,
+   "date": "2026-01-12",
+   "city": "Kyiv",
+   "carrier": "UPS",
+   "amount_eur": 371.64
+  },
+  "A": "```json\n{\n  \"order_id\": 9032,\n  \"date\": \"2026-01-12\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 371.64\n}\n```",
+  "B1": "{\n  \"order_id\": 9032,\n  \"date\": \"2026-01-12\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 371.64\n}",
+  "B2": "{\n  \"order_id\": 9032,\n  \"date\": \"2026-01-12\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 371.64\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-09-07, UPS delivered order #9650 to Poznan; the customer paid 268.72 EUR.",
+  "truth": {
+   "order_id": 9650,
+   "date": "2026-09-07",
+   "city": "Poznan",
+   "carrier": "UPS",
+   "amount_eur": 268.72
+  },
+  "A": "```json\n{\n  \"order_id\": 9650,\n  \"date\": \"2026-09-07\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 268.72\n}\n```",
+  "B1": "{\n  \"order_id\": 9650,\n  \"date\": \"2026-09-07\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 268.72\n}",
+  "B2": "{\n  \"order_id\": 9650,\n  \"date\": \"2026-09-07\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 268.72\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 1344 was shipped on 2026-06-21 to Kyiv by InPost for 466.49 EUR.",
+  "truth": {
+   "order_id": 1344,
+   "date": "2026-06-21",
+   "city": "Kyiv",
+   "carrier": "InPost",
+   "amount_eur": 466.49
+  },
+  "A": "```json\n{\n  \"order_id\": 1344,\n  \"date\": \"2026-06-21\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 466.49\n}\n```",
+  "B1": "{\n  \"order_id\": 1344,\n  \"date\": \"2026-06-21\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 466.49\n}",
+  "B2": "{\n  \"order_id\": 1344,\n  \"date\": \"2026-06-21\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 466.49\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-10-01, InPost delivered order #7178 to Vienna; the customer paid 268.91 EUR.",
+  "truth": {
+   "order_id": 7178,
+   "date": "2026-10-01",
+   "city": "Vienna",
+   "carrier": "InPost",
+   "amount_eur": 268.91
+  },
+  "A": "```json\n{\n  \"order_id\": 7178,\n  \"date\": \"2026-10-01\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 268.91\n}\n```",
+  "B1": "{\n  \"order_id\": 7178,\n  \"date\": \"2026-10-01\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 268.91\n}",
+  "B2": "{\n  \"order_id\": 7178,\n  \"date\": \"2026-10-01\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 268.91\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-01-19, FedEx delivered order #4214 to Dnipro; the customer paid 378.71 EUR.",
+  "truth": {
+   "order_id": 4214,
+   "date": "2026-01-19",
+   "city": "Dnipro",
+   "carrier": "FedEx",
+   "amount_eur": 378.71
+  },
+  "A": "```json\n{\n  \"order_id\": 4214,\n  \"date\": \"2026-01-19\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 378.71\n}\n```",
+  "B1": "{\n  \"order_id\": 4214,\n  \"date\": \"2026-01-19\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 378.71\n}",
+  "B2": "{\n  \"order_id\": 4214,\n  \"date\": \"2026-01-19\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 378.71\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-10-23, DHL delivered order #1737 to Kharkiv; the customer paid 473.41 EUR.",
+  "truth": {
+   "order_id": 1737,
+   "date": "2026-10-23",
+   "city": "Kharkiv",
+   "carrier": "DHL",
+   "amount_eur": 473.41
+  },
+  "A": "```json\n{\n  \"order_id\": 1737,\n  \"date\": \"2026-10-23\",\n  \"city\": \"Kharkiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 473.41\n}\n```",
+  "B1": "{\n  \"order_id\": 1737,\n  \"date\": \"2026-10-23\",\n  \"city\": \"Kharkiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 473.41\n}",
+  "B2": "{\n  \"order_id\": 1737,\n  \"date\": \"2026-10-23\",\n  \"city\": \"Kharkiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 473.41\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 4073 was shipped on 2026-07-07 to Prague by InPost for 469.54 EUR.",
+  "truth": {
+   "order_id": 4073,
+   "date": "2026-07-07",
+   "city": "Prague",
+   "carrier": "InPost",
+   "amount_eur": 469.54
+  },
+  "A": "```json\n{\n  \"order_id\": 4073,\n  \"date\": \"2026-07-07\",\n  \"city\": \"Prague\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 469.54\n}\n```",
+  "B1": "{\n  \"order_id\": 4073,\n  \"date\": \"2026-07-07\",\n  \"city\": \"Prague\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 469.54\n}",
+  "B2": "{\n  \"order_id\": 4073,\n  \"date\": \"2026-07-07\",\n  \"city\": \"Prague\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 469.54\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 3171 was shipped on 2026-01-23 to Kyiv by DHL for 220.82 EUR.",
+  "truth": {
+   "order_id": 3171,
+   "date": "2026-01-23",
+   "city": "Kyiv",
+   "carrier": "DHL",
+   "amount_eur": 220.82
+  },
+  "A": "```json\n{\n  \"order_id\": 3171,\n  \"date\": \"2026-01-23\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 220.82\n}\n```",
+  "B1": "{\n  \"order_id\": 3171,\n  \"date\": \"2026-01-23\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 220.82\n}",
+  "B2": "{\n  \"order_id\": 3171,\n  \"date\": \"2026-01-23\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 220.82\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 8889 was shipped on 2026-11-09 to Prague by Nova Poshta for 82.83 EUR.",
+  "truth": {
+   "order_id": 8889,
+   "date": "2026-11-09",
+   "city": "Prague",
+   "carrier": "Nova Poshta",
+   "amount_eur": 82.83
+  },
+  "A": "```json\n{\n  \"order_id\": 8889,\n  \"date\": \"2026-11-09\",\n  \"city\": \"Prague\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 82.83\n}\n```",
+  "B1": "{\n  \"order_id\": 8889,\n  \"date\": \"2026-11-09\",\n  \"city\": \"Prague\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 82.83\n}",
+  "B2": "{\n  \"order_id\": 8889,\n  \"date\": \"2026-11-09\",\n  \"city\": \"Prague\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 82.83\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 4816 was shipped on 2026-06-06 to Berlin by FedEx for 405.27 EUR.",
+  "truth": {
+   "order_id": 4816,
+   "date": "2026-06-06",
+   "city": "Berlin",
+   "carrier": "FedEx",
+   "amount_eur": 405.27
+  },
+  "A": "```json\n{\n  \"order_id\": 4816,\n  \"date\": \"2026-06-06\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 405.27\n}\n```",
+  "B1": "{\n  \"order_id\": 4816,\n  \"date\": \"2026-06-06\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 405.27\n}",
+  "B2": "{\n  \"order_id\": 4816,\n  \"date\": \"2026-06-06\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 405.27\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: DHL picked up parcel 3010 (178.24 EUR) on 2026-01-22, destination: Prague.",
+  "truth": {
+   "order_id": 3010,
+   "date": "2026-01-22",
+   "city": "Prague",
+   "carrier": "DHL",
+   "amount_eur": 178.24
+  },
+  "A": "```json\n{\n  \"order_id\": 3010,\n  \"date\": \"2026-01-22\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 178.24\n}\n```",
+  "B1": "{\n  \"order_id\": 3010,\n  \"date\": \"2026-01-22\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 178.24\n}",
+  "B2": "{\n  \"order_id\": 3010,\n  \"date\": \"2026-01-22\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 178.24\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: FedEx picked up parcel 3240 (412.17 EUR) on 2026-11-02, destination: Vienna.",
+  "truth": {
+   "order_id": 3240,
+   "date": "2026-11-02",
+   "city": "Vienna",
+   "carrier": "FedEx",
+   "amount_eur": 412.17
+  },
+  "A": "```json\n{\n  \"order_id\": 3240,\n  \"date\": \"2026-11-02\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 412.17\n}\n```",
+  "B1": "{\n  \"order_id\": 3240,\n  \"date\": \"2026-11-02\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 412.17\n}",
+  "B2": "{\n  \"order_id\": 3240,\n  \"date\": \"2026-11-02\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 412.17\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-04-01, UPS delivered order #9352 to Dnipro; the customer paid 427.53 EUR.",
+  "truth": {
+   "order_id": 9352,
+   "date": "2026-04-01",
+   "city": "Dnipro",
+   "carrier": "UPS",
+   "amount_eur": 427.53
+  },
+  "A": "```json\n{\n  \"order_id\": 9352,\n  \"date\": \"2026-04-01\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 427.53\n}\n```",
+  "B1": "{\n  \"order_id\": 9352,\n  \"date\": \"2026-04-01\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 427.53\n}",
+  "B2": "{\n  \"order_id\": 9352,\n  \"date\": \"2026-04-01\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 427.53\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 5438 was shipped on 2026-09-19 to Kharkiv by Nova Poshta for 140.60 EUR.",
+  "truth": {
+   "order_id": 5438,
+   "date": "2026-09-19",
+   "city": "Kharkiv",
+   "carrier": "Nova Poshta",
+   "amount_eur": 140.6
+  },
+  "A": "```json\n{\n  \"order_id\": 5438,\n  \"date\": \"2026-09-19\",\n  \"city\": \"Kharkiv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 140.60\n}\n```",
+  "B1": "{\n  \"order_id\": 5438,\n  \"date\": \"2026-09-19\",\n  \"city\": \"Kharkiv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 140.60\n}",
+  "B2": "{\n  \"order_id\": 5438,\n  \"date\": \"2026-09-19\",\n  \"city\": \"Kharkiv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 140.60\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-01-14, InPost delivered order #4043 to Kyiv; the customer paid 189.97 EUR.",
+  "truth": {
+   "order_id": 4043,
+   "date": "2026-01-14",
+   "city": "Kyiv",
+   "carrier": "InPost",
+   "amount_eur": 189.97
+  },
+  "A": "```json\n{\n  \"order_id\": 4043,\n  \"date\": \"2026-01-14\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 189.97\n}\n```",
+  "B1": "{\n  \"order_id\": 4043,\n  \"date\": \"2026-01-14\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 189.97\n}",
+  "B2": "{\n  \"order_id\": 4043,\n  \"date\": \"2026-01-14\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 189.97\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 5717 was shipped on 2026-08-26 to Prague by DHL for 331.15 EUR.",
+  "truth": {
+   "order_id": 5717,
+   "date": "2026-08-26",
+   "city": "Prague",
+   "carrier": "DHL",
+   "amount_eur": 331.15
+  },
+  "A": "```json\n{\n  \"order_id\": 5717,\n  \"date\": \"2026-08-26\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 331.15\n}\n```",
+  "B1": "{\n  \"order_id\": 5717,\n  \"date\": \"2026-08-26\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 331.15\n}",
+  "B2": "{\n  \"order_id\": 5717,\n  \"date\": \"2026-08-26\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 331.15\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-07-24, Nova Poshta delivered order #7769 to Poznan; the customer paid 127.98 EUR.",
+  "truth": {
+   "order_id": 7769,
+   "date": "2026-07-24",
+   "city": "Poznan",
+   "carrier": "Nova Poshta",
+   "amount_eur": 127.98
+  },
+  "A": "```json\n{\n  \"order_id\": 7769,\n  \"date\": \"2026-07-24\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 127.98\n}\n```",
+  "B1": "{\n  \"order_id\": 7769,\n  \"date\": \"2026-07-24\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 127.98\n}",
+  "B2": "{\n  \"order_id\": 7769,\n  \"date\": \"2026-07-24\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 127.98\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-12-12, Nova Poshta delivered order #7933 to Kyiv; the customer paid 301.07 EUR.",
+  "truth": {
+   "order_id": 7933,
+   "date": "2026-12-12",
+   "city": "Kyiv",
+   "carrier": "Nova Poshta",
+   "amount_eur": 301.07
+  },
+  "A": "```json\n{\n  \"order_id\": 7933,\n  \"date\": \"2026-12-12\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 301.07\n}\n```",
+  "B1": "{\n  \"order_id\": 7933,\n  \"date\": \"2026-12-12\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 301.07\n}",
+  "B2": "{\n  \"order_id\": 7933,\n  \"date\": \"2026-12-12\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 301.07\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: DPD picked up parcel 1162 (373.10 EUR) on 2026-06-03, destination: Odesa.",
+  "truth": {
+   "order_id": 1162,
+   "date": "2026-06-03",
+   "city": "Odesa",
+   "carrier": "DPD",
+   "amount_eur": 373.1
+  },
+  "A": "```json\n{\n  \"order_id\": 1162,\n  \"date\": \"2026-06-03\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 373.10\n}\n```",
+  "B1": "{\n  \"order_id\": 1162,\n  \"date\": \"2026-06-03\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 373.10\n}",
+  "B2": "{\n  \"order_id\": 1162,\n  \"date\": \"2026-06-03\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 373.10\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 4646 was shipped on 2026-11-21 to Odesa by Nova Poshta for 327.63 EUR.",
+  "truth": {
+   "order_id": 4646,
+   "date": "2026-11-21",
+   "city": "Odesa",
+   "carrier": "Nova Poshta",
+   "amount_eur": 327.63
+  },
+  "A": "```json\n{\n  \"order_id\": 4646,\n  \"date\": \"2026-11-21\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 327.63\n}\n```",
+  "B1": "{\n  \"order_id\": 4646,\n  \"date\": \"2026-11-21\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 327.63\n}",
+  "B2": "{\n  \"order_id\": 4646,\n  \"date\": \"2026-11-21\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 327.63\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 9559 was shipped on 2026-04-16 to Berlin by FedEx for 110.72 EUR.",
+  "truth": {
+   "order_id": 9559,
+   "date": "2026-04-16",
+   "city": "Berlin",
+   "carrier": "FedEx",
+   "amount_eur": 110.72
+  },
+  "A": "```json\n{\n  \"order_id\": 9559,\n  \"date\": \"2026-04-16\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 110.72\n}\n```",
+  "B1": "{\n  \"order_id\": 9559,\n  \"date\": \"2026-04-16\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 110.72\n}",
+  "B2": "{\n  \"order_id\": 9559,\n  \"date\": \"2026-04-16\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 110.72\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Nova Poshta picked up parcel 7755 (228.40 EUR) on 2026-06-28, destination: Lviv.",
+  "truth": {
+   "order_id": 7755,
+   "date": "2026-06-28",
+   "city": "Lviv",
+   "carrier": "Nova Poshta",
+   "amount_eur": 228.4
+  },
+  "A": "```json\n{\n  \"order_id\": 7755,\n  \"date\": \"2026-06-28\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 228.40\n}\n```",
+  "B1": "{\n  \"order_id\": 7755,\n  \"date\": \"2026-06-28\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 228.40\n}",
+  "B2": "{\n  \"order_id\": 7755,\n  \"date\": \"2026-06-28\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 228.40\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: UPS picked up parcel 3613 (209.75 EUR) on 2026-09-04, destination: Lviv.",
+  "truth": {
+   "order_id": 3613,
+   "date": "2026-09-04",
+   "city": "Lviv",
+   "carrier": "UPS",
+   "amount_eur": 209.75
+  },
+  "A": "```json\n{\n  \"order_id\": 3613,\n  \"date\": \"2026-09-04\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 209.75\n}\n```",
+  "B1": "{\n  \"order_id\": 3613,\n  \"date\": \"2026-09-04\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 209.75\n}",
+  "B2": "{\n  \"order_id\": 3613,\n  \"date\": \"2026-09-04\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 209.75\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: DHL picked up parcel 9123 (254.01 EUR) on 2026-10-01, destination: Berlin.",
+  "truth": {
+   "order_id": 9123,
+   "date": "2026-10-01",
+   "city": "Berlin",
+   "carrier": "DHL",
+   "amount_eur": 254.01
+  },
+  "A": "```json\n{\n  \"order_id\": 9123,\n  \"date\": \"2026-10-01\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 254.01\n}\n```",
+  "B1": "{\n  \"order_id\": 9123,\n  \"date\": \"2026-10-01\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 254.01\n}",
+  "B2": "{\n  \"order_id\": 9123,\n  \"date\": \"2026-10-01\",\n  \"city\": \"Berlin\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 254.01\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-04-10, DPD delivered order #3016 to Lviv; the customer paid 130.57 EUR.",
+  "truth": {
+   "order_id": 3016,
+   "date": "2026-04-10",
+   "city": "Lviv",
+   "carrier": "DPD",
+   "amount_eur": 130.57
+  },
+  "A": "```json\n{\n  \"order_id\": 3016,\n  \"date\": \"2026-04-10\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 130.57\n}\n```",
+  "B1": "{\n  \"order_id\": 3016,\n  \"date\": \"2026-04-10\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 130.57\n}",
+  "B2": "{\n  \"order_id\": 3016,\n  \"date\": \"2026-04-10\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 130.57\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 8931 was shipped on 2026-12-21 to Vienna by FedEx for 361.94 EUR.",
+  "truth": {
+   "order_id": 8931,
+   "date": "2026-12-21",
+   "city": "Vienna",
+   "carrier": "FedEx",
+   "amount_eur": 361.94
+  },
+  "A": "```json\n{\n  \"order_id\": 8931,\n  \"date\": \"2026-12-21\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 361.94\n}\n```",
+  "B1": "{\n  \"order_id\": 8931,\n  \"date\": \"2026-12-21\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 361.94\n}",
+  "B2": "{\n  \"order_id\": 8931,\n  \"date\": \"2026-12-21\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 361.94\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-10-09, DHL delivered order #2222 to Kyiv; the customer paid 49.62 EUR.",
+  "truth": {
+   "order_id": 2222,
+   "date": "2026-10-09",
+   "city": "Kyiv",
+   "carrier": "DHL",
+   "amount_eur": 49.62
+  },
+  "A": "```json\n{\n  \"order_id\": 2222,\n  \"date\": \"2026-10-09\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 49.62\n}\n```",
+  "B1": "{\n  \"order_id\": 2222,\n  \"date\": \"2026-10-09\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 49.62\n}",
+  "B2": "{\n  \"order_id\": 2222,\n  \"date\": \"2026-10-09\",\n  \"city\": \"Kyiv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 49.62\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: DPD picked up parcel 4711 (93.28 EUR) on 2026-06-12, destination: Odesa.",
+  "truth": {
+   "order_id": 4711,
+   "date": "2026-06-12",
+   "city": "Odesa",
+   "carrier": "DPD",
+   "amount_eur": 93.28
+  },
+  "A": "```json\n{\n  \"order_id\": 4711,\n  \"date\": \"2026-06-12\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 93.28\n}\n```",
+  "B1": "{\n  \"order_id\": 4711,\n  \"date\": \"2026-06-12\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 93.28\n}",
+  "B2": "{\n  \"order_id\": 4711,\n  \"date\": \"2026-06-12\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 93.28\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-11-14, Nova Poshta delivered order #1404 to Prague; the customer paid 277.23 EUR.",
+  "truth": {
+   "order_id": 1404,
+   "date": "2026-11-14",
+   "city": "Prague",
+   "carrier": "Nova Poshta",
+   "amount_eur": 277.23
+  },
+  "A": "```json\n{\n  \"order_id\": 1404,\n  \"date\": \"2026-11-14\",\n  \"city\": \"Prague\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 277.23\n}\n```",
+  "B1": "{\n  \"order_id\": 1404,\n  \"date\": \"2026-11-14\",\n  \"city\": \"Prague\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 277.23\n}",
+  "B2": "{\n  \"order_id\": 1404,\n  \"date\": \"2026-11-14\",\n  \"city\": \"Prague\",\n  \"carrier\": \"Nova Poshta\",\n  \"amount_eur\": 277.23\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: UPS picked up parcel 5188 (339.14 EUR) on 2026-01-18, destination: Vienna.",
+  "truth": {
+   "order_id": 5188,
+   "date": "2026-01-18",
+   "city": "Vienna",
+   "carrier": "UPS",
+   "amount_eur": 339.14
+  },
+  "A": "```json\n{\n  \"order_id\": 5188,\n  \"date\": \"2026-01-18\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 339.14\n}\n```",
+  "B1": "{\n  \"order_id\": 5188,\n  \"date\": \"2026-01-18\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 339.14\n}",
+  "B2": "{\n  \"order_id\": 5188,\n  \"date\": \"2026-01-18\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"UPS\",\n  \"amount_eur\": 339.14\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-02-02, DHL delivered order #5591 to Lviv; the customer paid 383.73 EUR.",
+  "truth": {
+   "order_id": 5591,
+   "date": "2026-02-02",
+   "city": "Lviv",
+   "carrier": "DHL",
+   "amount_eur": 383.73
+  },
+  "A": "```json\n{\n  \"order_id\": 5591,\n  \"date\": \"2026-02-02\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 383.73\n}\n```",
+  "B1": "{\n  \"order_id\": 5591,\n  \"date\": \"2026-02-02\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 383.73\n}",
+  "B2": "{\n  \"order_id\": 5591,\n  \"date\": \"2026-02-02\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 383.73\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-01-24, FedEx delivered order #2101 to Odesa; the customer paid 259.54 EUR.",
+  "truth": {
+   "order_id": 2101,
+   "date": "2026-01-24",
+   "city": "Odesa",
+   "carrier": "FedEx",
+   "amount_eur": 259.54
+  },
+  "A": "```json\n{\n  \"order_id\": 2101,\n  \"date\": \"2026-01-24\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 259.54\n}\n```",
+  "B1": "{\n  \"order_id\": 2101,\n  \"date\": \"2026-01-24\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 259.54\n}",
+  "B2": "{\n  \"order_id\": 2101,\n  \"date\": \"2026-01-24\",\n  \"city\": \"Odesa\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 259.54\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-07-26, DPD delivered order #8645 to Krakow; the customer paid 318.64 EUR.",
+  "truth": {
+   "order_id": 8645,
+   "date": "2026-07-26",
+   "city": "Krakow",
+   "carrier": "DPD",
+   "amount_eur": 318.64
+  },
+  "A": "```json\n{\n  \"order_id\": 8645,\n  \"date\": \"2026-07-26\",\n  \"city\": \"Krakow\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 318.64\n}\n```",
+  "B1": "{\n  \"order_id\": 8645,\n  \"date\": \"2026-07-26\",\n  \"city\": \"Krakow\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 318.64\n}",
+  "B2": "{\n  \"order_id\": 8645,\n  \"date\": \"2026-07-26\",\n  \"city\": \"Krakow\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 318.64\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 1709 was shipped on 2026-06-03 to Poznan by DHL for 199.44 EUR.",
+  "truth": {
+   "order_id": 1709,
+   "date": "2026-06-03",
+   "city": "Poznan",
+   "carrier": "DHL",
+   "amount_eur": 199.44
+  },
+  "A": "```json\n{\n  \"order_id\": 1709,\n  \"date\": \"2026-06-03\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 199.44\n}\n```",
+  "B1": "{\"order_id\": 1709, \"date\": \"2026-06-03\", \"city\": \"Poznan\", \"carrier\": \"DHL\", \"amount_eur\": 199.44}",
+  "B2": "{\n  \"order_id\": 1709,\n  \"date\": \"2026-06-03\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 199.44\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 9852 was shipped on 2026-06-19 to Vienna by DPD for 286.58 EUR.",
+  "truth": {
+   "order_id": 9852,
+   "date": "2026-06-19",
+   "city": "Vienna",
+   "carrier": "DPD",
+   "amount_eur": 286.58
+  },
+  "A": "```json\n{\n  \"order_id\": 9852,\n  \"date\": \"2026-06-19\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 286.58\n}\n```",
+  "B1": "{\n  \"order_id\": 9852,\n  \"date\": \"2026-06-19\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 286.58\n}",
+  "B2": "{\n  \"order_id\": 9852,\n  \"date\": \"2026-06-19\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 286.58\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 7088 was shipped on 2026-06-26 to Dnipro by DHL for 102.97 EUR.",
+  "truth": {
+   "order_id": 7088,
+   "date": "2026-06-26",
+   "city": "Dnipro",
+   "carrier": "DHL",
+   "amount_eur": 102.97
+  },
+  "A": "```json\n{\n  \"order_id\": 7088,\n  \"date\": \"2026-06-26\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 102.97\n}\n```",
+  "B1": "{\n  \"order_id\": 7088,\n  \"date\": \"2026-06-26\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 102.97\n}",
+  "B2": "{\n  \"order_id\": 7088,\n  \"date\": \"2026-06-26\",\n  \"city\": \"Dnipro\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 102.97\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 4422 was shipped on 2026-09-23 to Prague by DPD for 110.35 EUR.",
+  "truth": {
+   "order_id": 4422,
+   "date": "2026-09-23",
+   "city": "Prague",
+   "carrier": "DPD",
+   "amount_eur": 110.35
+  },
+  "A": "```json\n{\n  \"order_id\": 4422,\n  \"date\": \"2026-09-23\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 110.35\n}\n```",
+  "B1": "{\n  \"order_id\": 4422,\n  \"date\": \"2026-09-23\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 110.35\n}",
+  "B2": "{\n  \"order_id\": 4422,\n  \"date\": \"2026-09-23\",\n  \"city\": \"Prague\",\n  \"carrier\": \"DPD\",\n  \"amount_eur\": 110.35\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 3178 was shipped on 2026-06-21 to Poznan by DHL for 68.59 EUR.",
+  "truth": {
+   "order_id": 3178,
+   "date": "2026-06-21",
+   "city": "Poznan",
+   "carrier": "DHL",
+   "amount_eur": 68.59
+  },
+  "A": "```json\n{\n  \"order_id\": 3178,\n  \"date\": \"2026-06-21\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 68.59\n}\n```",
+  "B1": "{\n  \"order_id\": 3178,\n  \"date\": \"2026-06-21\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 68.59\n}",
+  "B2": "{\n  \"order_id\": 3178,\n  \"date\": \"2026-06-21\",\n  \"city\": \"Poznan\",\n  \"carrier\": \"DHL\",\n  \"amount_eur\": 68.59\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: Order 5205 was shipped on 2026-06-02 to Vienna by InPost for 185.69 EUR.",
+  "truth": {
+   "order_id": 5205,
+   "date": "2026-06-02",
+   "city": "Vienna",
+   "carrier": "InPost",
+   "amount_eur": 185.69
+  },
+  "A": "```json\n{\n  \"order_id\": 5205,\n  \"date\": \"2026-06-02\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 185.69\n}\n```",
+  "B1": "{\n  \"order_id\": 5205,\n  \"date\": \"2026-06-02\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 185.69\n}",
+  "B2": "{\n  \"order_id\": 5205,\n  \"date\": \"2026-06-02\",\n  \"city\": \"Vienna\",\n  \"carrier\": \"InPost\",\n  \"amount_eur\": 185.69\n}"
+ },
+ {
+  "type": "J",
+  "q": "Extract the fields from this sentence and answer with JSON only, using the keys order_id (number), date (YYYY-MM-DD), city, carrier, amount_eur (number). Sentence: On 2026-02-09, FedEx delivered order #2954 to Lviv; the customer paid 121.23 EUR.",
+  "truth": {
+   "order_id": 2954,
+   "date": "2026-02-09",
+   "city": "Lviv",
+   "carrier": "FedEx",
+   "amount_eur": 121.23
+  },
+  "A": "```json\n{\n  \"order_id\": 2954,\n  \"date\": \"2026-02-09\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 121.23\n}\n```",
+  "B1": "{\n  \"order_id\": 2954,\n  \"date\": \"2026-02-09\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 121.23\n}",
+  "B2": "{\n  \"order_id\": 2954,\n  \"date\": \"2026-02-09\",\n  \"city\": \"Lviv\",\n  \"carrier\": \"FedEx\",\n  \"amount_eur\": 121.23\n}"
+ },
+ {
+  "type": "N",
+  "q": "What is 18% of 214? Answer with the number only.",
+  "truth": 38.52,
+  "A": "38.52",
+  "B1": "38.52",
+  "B2": "38.52"
+ },
+ {
+  "type": "N",
+  "q": "What is (365 - 59) divided by 16, rounded to 2 decimals? Answer with the number only.",
+  "truth": 19.12,
+  "A": "19.38",
+  "B1": "306 / 16 = 19.25",
+  "B2": "First, subtract 59 from 365:\n\n365 - 59 = 306\n\nNext, divide the result by 16:\n\n306 / 16 = 19.125\n\nFinally, round the result to 2 decimal places:\n\n19.125 rounded to 2 decimal places is 19.13"
+ },
+ {
+  "type": "N",
+  "q": "What is (408 - 89) divided by 12, rounded to 2 decimals? Answer with the number only.",
+  "truth": 26.58,
+  "A": "26.58",
+  "B1": "319 / 12 = 26.5833",
+  "B2": "First, subtract 89 from 408:\n\n408 - 89 = 319\n\nNext, divide the result by 12:\n\n319 / 12 = 26.583333...\n\nRounded to two decimal places, the answer is:\n\n26.58"
+ },
+ {
+  "type": "N",
+  "q": "What is 16 times 23? Answer with the number only.",
+  "truth": 368,
+  "A": "368",
+  "B1": "368",
+  "B2": "368"
+ },
+ {
+  "type": "N",
+  "q": "What is 18% of 623? Answer with the number only.",
+  "truth": 112.14,
+  "A": "112.14",
+  "B1": "113.14",
+  "B2": "112.14"
+ },
+ {
+  "type": "N",
+  "q": "What is 23% of 414? Answer with the number only.",
+  "truth": 95.22,
+  "A": "95.22",
+  "B1": "95.22",
+  "B2": "95"
+ },
+ {
+  "type": "N",
+  "q": "What is 17 times 23? Answer with the number only.",
+  "truth": 391,
+  "A": "391",
+  "B1": "391",
+  "B2": "391"
+ },
+ {
+  "type": "N",
+  "q": "What is 15% of 127? Answer with the number only.",
+  "truth": 19.05,
+  "A": "19.05",
+  "B1": "19.05",
+  "B2": "19.05"
+ },
+ {
+  "type": "N",
+  "q": "What is 35% of 778? Answer with the number only.",
+  "truth": 272.3,
+  "A": "272.3",
+  "B1": "272.3",
+  "B2": "271"
+ },
+ {
+  "type": "N",
+  "q": "What is (603 - 42) divided by 6, rounded to 2 decimals? Answer with the number only.",
+  "truth": 93.5,
+  "A": "93.50",
+  "B1": "61.17",
+  "B2": "2.00"
+ },
+ {
+  "type": "N",
+  "q": "What is 15% of 556? Answer with the number only.",
+  "truth": 83.4,
+  "A": "83.4",
+  "B1": "83.4",
+  "B2": "83"
+ },
+ {
+  "type": "N",
+  "q": "What is 17% of 58? Answer with the number only.",
+  "truth": 9.86,
+  "A": "9.86",
+  "B1": "9.86",
+  "B2": "9"
+ },
+ {
+  "type": "N",
+  "q": "What is 15% of 220? Answer with the number only.",
+  "truth": 33.0,
+  "A": "33",
+  "B1": "33",
+  "B2": "33"
+ },
+ {
+  "type": "N",
+  "q": "What is 45% of 646? Answer with the number only.",
+  "truth": 290.7,
+  "A": "290.7",
+  "B1": "291.3",
+  "B2": "289"
+ },
+ {
+  "type": "N",
+  "q": "What is (561 - 52) divided by 14, rounded to 2 decimals? Answer with the number only.",
+  "truth": 36.36,
+  "A": "36.50",
+  "B1": "509 / 14 = 36.21",
+  "B2": "14.29"
+ },
+ {
+  "type": "N",
+  "q": "What is (660 - 47) divided by 3, rounded to 2 decimals? Answer with the number only.",
+  "truth": 204.33,
+  "A": "204.33",
+  "B1": "613.00",
+  "B2": "1.67"
+ },
+ {
+  "type": "N",
+  "q": "What is (142 - 79) divided by 15, rounded to 2 decimals? Answer with the number only.",
+  "truth": 4.2,
+  "A": "4.20",
+  "B1": "63 / 15 = 4.20",
+  "B2": "First, subtract 79 from 142:\n\n142 - 79 = 63\n\nNext, divide the result by 15:\n\n63 / 15 = 4.2\n\nRounded to two decimal places, the answer is:\n\n4.20"
+ },
+ {
+  "type": "N",
+  "q": "What is 81 times 35? Answer with the number only.",
+  "truth": 2835,
+  "A": "2835",
+  "B1": "2845",
+  "B2": "2835"
+ },
+ {
+  "type": "N",
+  "q": "What is 17 times 65? Answer with the number only.",
+  "truth": 1105,
+  "A": "1105",
+  "B1": "1105",
+  "B2": "1105"
+ },
+ {
+  "type": "N",
+  "q": "What is 35% of 57? Answer with the number only.",
+  "truth": 19.95,
+  "A": "19.95",
+  "B1": "19.95",
+  "B2": "1995"
+ },
+ {
+  "type": "N",
+  "q": "What is 15% of 364? Answer with the number only.",
+  "truth": 54.6,
+  "A": "54.6",
+  "B1": "55.1",
+  "B2": "24.6"
+ },
+ {
+  "type": "N",
+  "q": "What is 29 times 24? Answer with the number only.",
+  "truth": 696,
+  "A": "696",
+  "B1": "696",
+  "B2": "696"
+ },
+ {
+  "type": "N",
+  "q": "What is (875 - 56) divided by 11, rounded to 2 decimals? Answer with the number only.",
+  "truth": 74.45,
+  "A": "74.27",
+  "B1": "819 / 11 = 74.36",
+  "B2": "First, perform the subtraction: 875 - 56 = 819.\n\nNext, divide the result by 11: 819 ÷ 11 = 74.454545...\n\nRounded to two decimal places, the answer is 74.45."
+ },
+ {
+  "type": "N",
+  "q": "What is 12% of 780? Answer with the number only.",
+  "truth": 93.6,
+  "A": "93.6",
+  "B1": "94.4",
+  "B2": "93.6"
+ },
+ {
+  "type": "N",
+  "q": "What is 66 times 68? Answer with the number only.",
+  "truth": 4488,
+  "A": "4488",
+  "B1": "4488",
+  "B2": "4448"
+ },
+ {
+  "type": "N",
+  "q": "What is 69 times 58? Answer with the number only.",
+  "truth": 4002,
+  "A": "4002",
+  "B1": "3992",
+  "B2": "3322"
+ },
+ {
+  "type": "N",
+  "q": "What is 17% of 375? Answer with the number only.",
+  "truth": 63.75,
+  "A": "63.75",
+  "B1": "63.75",
+  "B2": "63"
+ },
+ {
+  "type": "N",
+  "q": "What is 23% of 288? Answer with the number only.",
+  "truth": 66.24,
+  "A": "66.24",
+  "B1": "66.24",
+  "B2": "66"
+ },
+ {
+  "type": "N",
+  "q": "What is (499 - 32) divided by 8, rounded to 2 decimals? Answer with the number only.",
+  "truth": 58.38,
+  "A": "58.38",
+  "B1": "467 / 8 = 58.375",
+  "B2": "First, perform the subtraction: 499 - 32 = 467.\n\nNext, divide the result by 8: 467 ÷ 8 = 58.375.\n\nRounded to two decimal places, the answer is 58.38."
+ },
+ {
+  "type": "N",
+  "q": "What is 74 times 74? Answer with the number only.",
+  "truth": 5476,
+  "A": "5476",
+  "B1": "5476",
+  "B2": "5476"
+ },
+ {
+  "type": "N",
+  "q": "What is 25 times 14? Answer with the number only.",
+  "truth": 350,
+  "A": "350",
+  "B1": "350",
+  "B2": "350"
+ },
+ {
+  "type": "N",
+  "q": "What is (362 - 53) divided by 6, rounded to 2 decimals? Answer with the number only.",
+  "truth": 51.5,
+  "A": "51.50",
+  "B1": "309 / 6 = 51.50",
+  "B2": "1. Subtract 53 from 362 to get 309.\n2. Divide 309 by 6 to get 51.5.\n3. Round 51.5 to 2 decimal places to get 51.50."
+ },
+ {
+  "type": "N",
+  "q": "What is 12% of 322? Answer with the number only.",
+  "truth": 38.64,
+  "A": "38.64",
+  "B1": "38.64",
+  "B2": "38.64"
+ },
+ {
+  "type": "N",
+  "q": "What is (502 - 46) divided by 19, rounded to 2 decimals? Answer with the number only.",
+  "truth": 24.0,
+  "A": "24.00",
+  "B1": "456 / 19 = 24.00",
+  "B2": "(502 - 46) / 19 = 456 / 19 = 24.00"
+ },
+ {
+  "type": "N",
+  "q": "What is 59 times 94? Answer with the number only.",
+  "truth": 5546,
+  "A": "5546",
+  "B1": "5546",
+  "B2": "5538"
+ },
+ {
+  "type": "N",
+  "q": "What is 45% of 836? Answer with the number only.",
+  "truth": 376.2,
+  "A": "376.2",
+  "B1": "379.8",
+  "B2": "378"
+ },
+ {
+  "type": "N",
+  "q": "What is 12% of 762? Answer with the number only.",
+  "truth": 91.44,
+  "A": "91.44",
+  "B1": "91.44",
+  "B2": "91.44"
+ },
+ {
+  "type": "N",
+  "q": "What is (794 - 49) divided by 5, rounded to 2 decimals? Answer with the number only.",
+  "truth": 149.0,
+  "A": "149.00",
+  "B1": "745 / 5 = 149.00",
+  "B2": "First, perform the subtraction: 794 - 49 = 745.\n\nNext, divide the result by 5: 745 ÷ 5 = 149.\n\nNow, round 149 to two decimal places, which is 149.00."
+ },
+ {
+  "type": "N",
+  "q": "What is 96 times 96? Answer with the number only.",
+  "truth": 9216,
+  "A": "9216",
+  "B1": "9216",
+  "B2": "9216"
+ },
+ {
+  "type": "N",
+  "q": "What is 71 times 61? Answer with the number only.",
+  "truth": 4331,
+  "A": "4331",
+  "B1": "4331",
+  "B2": "4321"
+ }
+]
