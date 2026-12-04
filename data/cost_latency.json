@@ -1,0 +1,2528 @@
+{
+ "A": [
+  {
+   "latency_s": 1.6190689820796251,
+   "prompt_tokens": 20,
+   "completion_tokens": 17,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0251315105706453,
+   "prompt_tokens": 20,
+   "completion_tokens": 24,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3557780114933848,
+   "prompt_tokens": 20,
+   "completion_tokens": 23,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3716496424749494,
+   "prompt_tokens": 21,
+   "completion_tokens": 23,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8218277636915445,
+   "prompt_tokens": 20,
+   "completion_tokens": 9,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6173001984134316,
+   "prompt_tokens": 20,
+   "completion_tokens": 9,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0316228214651346,
+   "prompt_tokens": 23,
+   "completion_tokens": 36,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1906460709869862,
+   "prompt_tokens": 21,
+   "completion_tokens": 38,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0190256144851446,
+   "prompt_tokens": 21,
+   "completion_tokens": 19,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7169823246076703,
+   "prompt_tokens": 21,
+   "completion_tokens": 7,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7997126542031765,
+   "prompt_tokens": 23,
+   "completion_tokens": 12,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.9342043697834015,
+   "prompt_tokens": 20,
+   "completion_tokens": 7,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2969800075516105,
+   "prompt_tokens": 26,
+   "completion_tokens": 43,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.9030335079878569,
+   "prompt_tokens": 18,
+   "completion_tokens": 28,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1523474026471376,
+   "prompt_tokens": 23,
+   "completion_tokens": 12,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7138635506853461,
+   "prompt_tokens": 26,
+   "completion_tokens": 17,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1265124836936593,
+   "prompt_tokens": 21,
+   "completion_tokens": 27,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.9016011236235499,
+   "prompt_tokens": 18,
+   "completion_tokens": 27,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8366715153679252,
+   "prompt_tokens": 18,
+   "completion_tokens": 7,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7429480301216245,
+   "prompt_tokens": 18,
+   "completion_tokens": 9,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7987507777288556,
+   "prompt_tokens": 25,
+   "completion_tokens": 14,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6474070651456714,
+   "prompt_tokens": 22,
+   "completion_tokens": 11,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8209984302520752,
+   "prompt_tokens": 20,
+   "completion_tokens": 9,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8054470140486956,
+   "prompt_tokens": 29,
+   "completion_tokens": 21,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7860090006142855,
+   "prompt_tokens": 19,
+   "completion_tokens": 7,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.556188503280282,
+   "prompt_tokens": 19,
+   "completion_tokens": 7,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7658321373164654,
+   "prompt_tokens": 22,
+   "completion_tokens": 11,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6849394710734487,
+   "prompt_tokens": 18,
+   "completion_tokens": 12,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6300781117752194,
+   "prompt_tokens": 20,
+   "completion_tokens": 8,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8604740258306265,
+   "prompt_tokens": 28,
+   "completion_tokens": 17,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0984309539198875,
+   "prompt_tokens": 18,
+   "completion_tokens": 7,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1361856684088707,
+   "prompt_tokens": 25,
+   "completion_tokens": 40,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.9557760516181588,
+   "prompt_tokens": 25,
+   "completion_tokens": 38,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1886708810925484,
+   "prompt_tokens": 26,
+   "completion_tokens": 39,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0942958481609821,
+   "prompt_tokens": 18,
+   "completion_tokens": 41,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0024038823321462,
+   "prompt_tokens": 21,
+   "completion_tokens": 46,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8006082437932491,
+   "prompt_tokens": 23,
+   "completion_tokens": 13,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8906580721959472,
+   "prompt_tokens": 21,
+   "completion_tokens": 32,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0413859840482473,
+   "prompt_tokens": 23,
+   "completion_tokens": 29,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8458239585161209,
+   "prompt_tokens": 24,
+   "completion_tokens": 11,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1738361548632383,
+   "prompt_tokens": 70,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2639518389478326,
+   "prompt_tokens": 73,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1957371095195413,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3974840566515923,
+   "prompt_tokens": 73,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.5759278368204832,
+   "prompt_tokens": 75,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1310373404994607,
+   "prompt_tokens": 74,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2295711999759078,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.4205923434346914,
+   "prompt_tokens": 70,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2223150338977575,
+   "prompt_tokens": 72,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.8809399418532848,
+   "prompt_tokens": 71,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3515500519424677,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.366902831941843,
+   "prompt_tokens": 72,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1648307014256716,
+   "prompt_tokens": 74,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3616566257551312,
+   "prompt_tokens": 74,
+   "completion_tokens": 56,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3111819261685014,
+   "prompt_tokens": 73,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1172323357313871,
+   "prompt_tokens": 70,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3520400309935212,
+   "prompt_tokens": 75,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.270931419916451,
+   "prompt_tokens": 74,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1492897411808372,
+   "prompt_tokens": 73,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1583158820867538,
+   "prompt_tokens": 73,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3121890826150775,
+   "prompt_tokens": 71,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.405957735143602,
+   "prompt_tokens": 74,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.4357132464647293,
+   "prompt_tokens": 72,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1225644759833813,
+   "prompt_tokens": 71,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.189692324027419,
+   "prompt_tokens": 74,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.046344474889338,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.203357526101172,
+   "prompt_tokens": 72,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.422893793322146,
+   "prompt_tokens": 73,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3331369534134865,
+   "prompt_tokens": 74,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.4067012267187238,
+   "prompt_tokens": 71,
+   "completion_tokens": 53,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0997106470167637,
+   "prompt_tokens": 73,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3702001553028822,
+   "prompt_tokens": 74,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2543984660878778,
+   "prompt_tokens": 74,
+   "completion_tokens": 55,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2683746758848429,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2825585911050439,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2518612602725625,
+   "prompt_tokens": 72,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3492826782166958,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.2310898369178176,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.1671494701877236,
+   "prompt_tokens": 71,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3693952690809965,
+   "prompt_tokens": 74,
+   "completion_tokens": 54,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.5793298147618771,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.9714773958548903,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7155902301892638,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6934836581349373,
+   "prompt_tokens": 21,
+   "completion_tokens": 1,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.5345121920108795,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6611640593037009,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8091070996597409,
+   "prompt_tokens": 21,
+   "completion_tokens": 1,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.53856360912323,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6211144300177693,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6782460361719131,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6920568626374006,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7011818997561932,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.5942449606955051,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7778295949101448,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6986802536994219,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.3725880905985832,
+   "prompt_tokens": 32,
+   "completion_tokens": 71,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.631260747089982,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6891466388478875,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6762166479602456,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7024711593985558,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8779105553403497,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6783232660964131,
+   "prompt_tokens": 21,
+   "completion_tokens": 1,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.723931485787034,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.259932043030858,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6896132379770279,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6610301481559873,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.6736851027235389,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.5688276188448071,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7150633847340941,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.5818600635975599,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.0846242839470506,
+   "prompt_tokens": 21,
+   "completion_tokens": 1,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7421687673777342,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.680961923673749,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8213317915797234,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 1.164074208587408,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.8633106369525194,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.5466193500906229,
+   "prompt_tokens": 22,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7045563850551844,
+   "prompt_tokens": 32,
+   "completion_tokens": 3,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.7175055099651217,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  },
+  {
+   "latency_s": 0.575126726180315,
+   "prompt_tokens": 21,
+   "completion_tokens": 2,
+   "model_returned": "gpt-4o-mini-2024-07-18",
+   "provider": null
+  }
+ ],
+ "B1": [
+  {
+   "latency_s": 0.3490050118416548,
+   "prompt_tokens": 48,
+   "completion_tokens": 35,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19265490863472223,
+   "prompt_tokens": 48,
+   "completion_tokens": 37,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15914598759263754,
+   "prompt_tokens": 48,
+   "completion_tokens": 23,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1723688216879964,
+   "prompt_tokens": 49,
+   "completion_tokens": 26,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14461202453821898,
+   "prompt_tokens": 48,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.7333806296810508,
+   "prompt_tokens": 28,
+   "completion_tokens": 15,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Amazon Bedrock"
+  },
+  {
+   "latency_s": 0.19657670333981514,
+   "prompt_tokens": 51,
+   "completion_tokens": 38,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.21758515946567059,
+   "prompt_tokens": 50,
+   "completion_tokens": 45,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19120123237371445,
+   "prompt_tokens": 49,
+   "completion_tokens": 17,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17394807003438473,
+   "prompt_tokens": 49,
+   "completion_tokens": 19,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.20759932696819305,
+   "prompt_tokens": 51,
+   "completion_tokens": 35,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16116670239716768,
+   "prompt_tokens": 48,
+   "completion_tokens": 26,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17699992284178734,
+   "prompt_tokens": 54,
+   "completion_tokens": 34,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1901497021317482,
+   "prompt_tokens": 46,
+   "completion_tokens": 37,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14862691704183817,
+   "prompt_tokens": 51,
+   "completion_tokens": 13,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17212940379977226,
+   "prompt_tokens": 54,
+   "completion_tokens": 16,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18874721974134445,
+   "prompt_tokens": 49,
+   "completion_tokens": 31,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.24287083093076944,
+   "prompt_tokens": 46,
+   "completion_tokens": 35,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17729940172284842,
+   "prompt_tokens": 46,
+   "completion_tokens": 26,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17901295609772205,
+   "prompt_tokens": 46,
+   "completion_tokens": 29,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.44522109907120466,
+   "prompt_tokens": 29,
+   "completion_tokens": 15,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "CoreWeave"
+  },
+  {
+   "latency_s": 0.13834544736891985,
+   "prompt_tokens": 50,
+   "completion_tokens": 12,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16034921072423458,
+   "prompt_tokens": 48,
+   "completion_tokens": 9,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1568167805671692,
+   "prompt_tokens": 57,
+   "completion_tokens": 22,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15782340057194233,
+   "prompt_tokens": 47,
+   "completion_tokens": 8,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19037521816790104,
+   "prompt_tokens": 47,
+   "completion_tokens": 8,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14556605461984873,
+   "prompt_tokens": 50,
+   "completion_tokens": 28,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14320604782551527,
+   "prompt_tokens": 47,
+   "completion_tokens": 15,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1568903923034668,
+   "prompt_tokens": 48,
+   "completion_tokens": 19,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.162936688400805,
+   "prompt_tokens": 56,
+   "completion_tokens": 18,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17094119265675545,
+   "prompt_tokens": 46,
+   "completion_tokens": 27,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1868656948208809,
+   "prompt_tokens": 53,
+   "completion_tokens": 36,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18169960845261812,
+   "prompt_tokens": 53,
+   "completion_tokens": 34,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19704428873956203,
+   "prompt_tokens": 54,
+   "completion_tokens": 26,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18202241323888302,
+   "prompt_tokens": 46,
+   "completion_tokens": 36,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1831669034436345,
+   "prompt_tokens": 49,
+   "completion_tokens": 33,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2122177854180336,
+   "prompt_tokens": 51,
+   "completion_tokens": 36,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.22917936090379953,
+   "prompt_tokens": 49,
+   "completion_tokens": 42,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1870951233431697,
+   "prompt_tokens": 51,
+   "completion_tokens": 31,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15308586042374372,
+   "prompt_tokens": 52,
+   "completion_tokens": 18,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1929193241521716,
+   "prompt_tokens": 99,
+   "completion_tokens": 50,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1989008765667677,
+   "prompt_tokens": 101,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.21789273619651794,
+   "prompt_tokens": 100,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17598086595535278,
+   "prompt_tokens": 101,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18641451839357615,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17094503343105316,
+   "prompt_tokens": 103,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17295534256845713,
+   "prompt_tokens": 99,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.21209130343049765,
+   "prompt_tokens": 100,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2154353028163314,
+   "prompt_tokens": 100,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18562831543385983,
+   "prompt_tokens": 98,
+   "completion_tokens": 50,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1866449946537614,
+   "prompt_tokens": 100,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2084562759846449,
+   "prompt_tokens": 99,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2031683148816228,
+   "prompt_tokens": 102,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.5995015157386661,
+   "prompt_tokens": 102,
+   "completion_tokens": 53,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17948137782514095,
+   "prompt_tokens": 102,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1962673719972372,
+   "prompt_tokens": 99,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18335344735533,
+   "prompt_tokens": 103,
+   "completion_tokens": 53,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.20473031420260668,
+   "prompt_tokens": 103,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.20684608444571495,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.20625201612710953,
+   "prompt_tokens": 102,
+   "completion_tokens": 53,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.25586262438446283,
+   "prompt_tokens": 98,
+   "completion_tokens": 50,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.210593206807971,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18632651772350073,
+   "prompt_tokens": 100,
+   "completion_tokens": 50,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2529980866238475,
+   "prompt_tokens": 100,
+   "completion_tokens": 50,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.20457533653825521,
+   "prompt_tokens": 102,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.23088495153933764,
+   "prompt_tokens": 98,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2046837294474244,
+   "prompt_tokens": 102,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19940240401774645,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.6244177920743823,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16698517184704542,
+   "prompt_tokens": 99,
+   "completion_tokens": 50,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19072456005960703,
+   "prompt_tokens": 102,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18439715262502432,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.20504250284284353,
+   "prompt_tokens": 102,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18199768662452698,
+   "prompt_tokens": 100,
+   "completion_tokens": 45,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18413035944104195,
+   "prompt_tokens": 99,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17727390490472317,
+   "prompt_tokens": 101,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17038350645452738,
+   "prompt_tokens": 99,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19560876674950123,
+   "prompt_tokens": 100,
+   "completion_tokens": 52,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.22588487528264523,
+   "prompt_tokens": 99,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16568717174232006,
+   "prompt_tokens": 101,
+   "completion_tokens": 51,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1558230035007,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14620062801986933,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17896392196416855,
+   "prompt_tokens": 60,
+   "completion_tokens": 11,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.27760084718465805,
+   "prompt_tokens": 49,
+   "completion_tokens": 2,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1448978092521429,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14154563751071692,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.13183721620589495,
+   "prompt_tokens": 49,
+   "completion_tokens": 2,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16555028315633535,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15713678672909737,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16255011223256588,
+   "prompt_tokens": 60,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14415127504616976,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15840091463178396,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1639068489894271,
+   "prompt_tokens": 50,
+   "completion_tokens": 2,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14743709564208984,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1596264885738492,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14324075542390347,
+   "prompt_tokens": 60,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1587693253532052,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.17326508648693562,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.13887078780680895,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.13293540012091398,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14129930827766657,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16744388733059168,
+   "prompt_tokens": 49,
+   "completion_tokens": 2,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15843492653220892,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1953447638079524,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.12614683154970407,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 1.1829511104151607,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1460388721898198,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14895132277160883,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18367513082921505,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1644902303814888,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.19390351977199316,
+   "prompt_tokens": 49,
+   "completion_tokens": 2,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.21908855065703392,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16244716569781303,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.18209224753081799,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14697404764592648,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.2185236755758524,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.1561873648315668,
+   "prompt_tokens": 50,
+   "completion_tokens": 4,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.16200569830834866,
+   "prompt_tokens": 60,
+   "completion_tokens": 10,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.15691050048917532,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  },
+  {
+   "latency_s": 0.14275172539055347,
+   "prompt_tokens": 49,
+   "completion_tokens": 3,
+   "model_returned": "meta-llama/llama-3.1-8b-instruct",
+   "provider": "Groq"
+  }
+ ],
+ "B2": [
+  {
+   "latency_s": 0.9752660198137164,
+   "prompt_tokens": 18,
+   "completion_tokens": 12,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.42134431190788746,
+   "prompt_tokens": 18,
+   "completion_tokens": 12,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.44793545734137297,
+   "prompt_tokens": 17,
+   "completion_tokens": 14,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.46405390556901693,
+   "prompt_tokens": 17,
+   "completion_tokens": 12,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.8124512769281864,
+   "prompt_tokens": 16,
+   "completion_tokens": 12,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.4490372696891427,
+   "prompt_tokens": 16,
+   "completion_tokens": 11,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.48226081673055887,
+   "prompt_tokens": 20,
+   "completion_tokens": 19,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.5003739325329661,
+   "prompt_tokens": 18,
+   "completion_tokens": 23,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.848499758169055,
+   "prompt_tokens": 17,
+   "completion_tokens": 7,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.7628173353150487,
+   "prompt_tokens": 17,
+   "completion_tokens": 8,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.3139891028404236,
+   "prompt_tokens": 20,
+   "completion_tokens": 10,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.7575918128713965,
+   "prompt_tokens": 17,
+   "completion_tokens": 8,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.3568677119910717,
+   "prompt_tokens": 22,
+   "completion_tokens": 13,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.4636134784668684,
+   "prompt_tokens": 14,
+   "completion_tokens": 23,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.3711764346808195,
+   "prompt_tokens": 19,
+   "completion_tokens": 13,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.5139798391610384,
+   "prompt_tokens": 22,
+   "completion_tokens": 15,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.4495594659820199,
+   "prompt_tokens": 19,
+   "completion_tokens": 15,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.884805528447032,
+   "prompt_tokens": 14,
+   "completion_tokens": 22,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.3009894099086523,
+   "prompt_tokens": 14,
+   "completion_tokens": 8,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.4908422725275159,
+   "prompt_tokens": 14,
+   "completion_tokens": 10,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.312574241310358,
+   "prompt_tokens": 21,
+   "completion_tokens": 16,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.1162995444610715,
+   "prompt_tokens": 20,
+   "completion_tokens": 17,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.6341235749423504,
+   "prompt_tokens": 16,
+   "completion_tokens": 3,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.4635508954524994,
+   "prompt_tokens": 25,
+   "completion_tokens": 21,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.31798694748431444,
+   "prompt_tokens": 15,
+   "completion_tokens": 8,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.31073519214987755,
+   "prompt_tokens": 15,
+   "completion_tokens": 8,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.3508485071361065,
+   "prompt_tokens": 18,
+   "completion_tokens": 12,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.550207108259201,
+   "prompt_tokens": 15,
+   "completion_tokens": 9,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.29985308833420277,
+   "prompt_tokens": 16,
+   "completion_tokens": 9,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.477923939935863,
+   "prompt_tokens": 24,
+   "completion_tokens": 22,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.31561981700360775,
+   "prompt_tokens": 14,
+   "completion_tokens": 8,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.7908022087067366,
+   "prompt_tokens": 22,
+   "completion_tokens": 26,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.9270011400803924,
+   "prompt_tokens": 21,
+   "completion_tokens": 13,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.4022299339994788,
+   "prompt_tokens": 22,
+   "completion_tokens": 16,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.4754559574648738,
+   "prompt_tokens": 14,
+   "completion_tokens": 22,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.8849424635991454,
+   "prompt_tokens": 17,
+   "completion_tokens": 18,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.357671364210546,
+   "prompt_tokens": 19,
+   "completion_tokens": 10,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.3579209381714463,
+   "prompt_tokens": 17,
+   "completion_tokens": 11,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.9063284052535892,
+   "prompt_tokens": 19,
+   "completion_tokens": 17,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.4379559578374028,
+   "prompt_tokens": 23,
+   "completion_tokens": 18,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.0560381906107068,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.9991736644878983,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.7756258537992835,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.1146733919158578,
+   "prompt_tokens": 79,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.2216688366606832,
+   "prompt_tokens": 81,
+   "completion_tokens": 63,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.681652219966054,
+   "prompt_tokens": 81,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.067016027867794,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.566225671209395,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.3001107955351472,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.3820289019495249,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.6794246817007661,
+   "prompt_tokens": 78,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.8851739494130015,
+   "prompt_tokens": 78,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.8127148570492864,
+   "prompt_tokens": 81,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.138899120502174,
+   "prompt_tokens": 80,
+   "completion_tokens": 63,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 1.7839003736153245,
+   "prompt_tokens": 79,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.9496020628139377,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.1233629286289215,
+   "prompt_tokens": 81,
+   "completion_tokens": 63,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 1.7054189275950193,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.4706488735973835,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.6672522453591228,
+   "prompt_tokens": 80,
+   "completion_tokens": 63,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.9829938430339098,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.0231026820838451,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.9997057281434536,
+   "prompt_tokens": 79,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.6627384014427662,
+   "prompt_tokens": 78,
+   "completion_tokens": 60,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.9896146450191736,
+   "prompt_tokens": 80,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 2.9700379269197583,
+   "prompt_tokens": 77,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.8810109877958894,
+   "prompt_tokens": 78,
+   "completion_tokens": 60,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.2915845811367035,
+   "prompt_tokens": 79,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.6907491944730282,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.9506502766162157,
+   "prompt_tokens": 78,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.6506255455315113,
+   "prompt_tokens": 80,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.1349899861961603,
+   "prompt_tokens": 81,
+   "completion_tokens": 63,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 2.6796577284112573,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.8005264708772302,
+   "prompt_tokens": 78,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.055078199133277,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.2274152720347047,
+   "prompt_tokens": 79,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 1.0526778204366565,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.1274610832333565,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 4.009021094068885,
+   "prompt_tokens": 77,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.8094452386721969,
+   "prompt_tokens": 80,
+   "completion_tokens": 62,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.26927984319627285,
+   "prompt_tokens": 21,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.8886757921427488,
+   "prompt_tokens": 33,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.595840317197144,
+   "prompt_tokens": 33,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.407173247076571,
+   "prompt_tokens": 19,
+   "completion_tokens": 4,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.28206085599958897,
+   "prompt_tokens": 21,
+   "completion_tokens": 7,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.25617238879203796,
+   "prompt_tokens": 21,
+   "completion_tokens": 3,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.8478858564049006,
+   "prompt_tokens": 19,
+   "completion_tokens": 4,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.7293411241844296,
+   "prompt_tokens": 21,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.5816868487745523,
+   "prompt_tokens": 21,
+   "completion_tokens": 4,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 1.0953705497086048,
+   "prompt_tokens": 32,
+   "completion_tokens": 61,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.9586647944524884,
+   "prompt_tokens": 21,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.7046046135947108,
+   "prompt_tokens": 20,
+   "completion_tokens": 2,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.8802037592977285,
+   "prompt_tokens": 21,
+   "completion_tokens": 3,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.4692385569214821,
+   "prompt_tokens": 21,
+   "completion_tokens": 4,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.5843220930546522,
+   "prompt_tokens": 33,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.945575981400907,
+   "prompt_tokens": 32,
+   "completion_tokens": 29,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.6052605612203479,
+   "prompt_tokens": 33,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.2747736182063818,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.2727837013080716,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.1349930688738823,
+   "prompt_tokens": 20,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.2843786012381315,
+   "prompt_tokens": 21,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.43758566956967115,
+   "prompt_tokens": 19,
+   "completion_tokens": 4,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.45081101451069117,
+   "prompt_tokens": 33,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.4030537223443389,
+   "prompt_tokens": 21,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.2975969891995192,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.5804141191765666,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "DeepInfra"
+  },
+  {
+   "latency_s": 0.24374581221491098,
+   "prompt_tokens": 21,
+   "completion_tokens": 3,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.2368056895211339,
+   "prompt_tokens": 21,
+   "completion_tokens": 3,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.6592518733814359,
+   "prompt_tokens": 32,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.32529501244425774,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.255313403904438,
+   "prompt_tokens": 19,
+   "completion_tokens": 4,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.0855497978627682,
+   "prompt_tokens": 32,
+   "completion_tokens": 65,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.26536048296839,
+   "prompt_tokens": 21,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 1.1112631000578403,
+   "prompt_tokens": 33,
+   "completion_tokens": 71,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.5650850124657154,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Io Net"
+  },
+  {
+   "latency_s": 0.47810635436326265,
+   "prompt_tokens": 21,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.2732980065047741,
+   "prompt_tokens": 21,
+   "completion_tokens": 6,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 3.1309536658227444,
+   "prompt_tokens": 32,
+   "completion_tokens": 66,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "NextBit"
+  },
+  {
+   "latency_s": 0.5743084494024515,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  },
+  {
+   "latency_s": 0.5066682696342468,
+   "prompt_tokens": 19,
+   "completion_tokens": 5,
+   "model_returned": "mistralai/mistral-nemo",
+   "provider": "Parasail"
+  }
+ ]
+}

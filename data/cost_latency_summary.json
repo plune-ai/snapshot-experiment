@@ -1,0 +1,68 @@
+{
+ "prices_per_1M_tokens_openrouter_list": {
+  "A": [
+   0.15,
+   0.6
+  ],
+  "B1": [
+   0.049999999999999996,
+   0.08
+  ],
+  "B2": [
+   0.029,
+   0.03
+  ]
+ },
+ "summary": {
+  "A": {
+   "n": 120,
+   "prompt_tokens": 4736,
+   "completion_tokens": 3141,
+   "cost_120": 0.002595,
+   "cost_per_1000": 0.021625000000000002,
+   "lat_median": 0.9869406390935183,
+   "lat_p95": 1.4067012267187238,
+   "models_returned": {
+    "gpt-4o-mini-2024-07-18": 120
+   },
+   "providers": {
+    "null": 120
+   }
+  },
+  "B1": {
+   "n": 120,
+   "prompt_tokens": 8067,
+   "completion_tokens": 3263,
+   "cost_120": 0.00066439,
+   "cost_per_1000": 0.005536583333333333,
+   "lat_median": 0.18059049313887954,
+   "lat_p95": 0.27760084718465805,
+   "models_returned": {
+    "meta-llama/llama-3.1-8b-instruct": 120
+   },
+   "providers": {
+    "Groq": 118,
+    "Amazon Bedrock": 1,
+    "CoreWeave": 1
+   }
+  },
+  "B2": {
+   "n": 120,
+   "prompt_tokens": 4812,
+   "completion_tokens": 3475,
+   "cost_120": 0.00024379799999999999,
+   "cost_per_1000": 0.00203165,
+   "lat_median": 0.7602045740932226,
+   "lat_p95": 1.8094452386721969,
+   "models_returned": {
+    "mistralai/mistral-nemo": 120
+   },
+   "providers": {
+    "NextBit": 52,
+    "DeepInfra": 17,
+    "Parasail": 19,
+    "Io Net": 32
+   }
+  }
+ }
+}

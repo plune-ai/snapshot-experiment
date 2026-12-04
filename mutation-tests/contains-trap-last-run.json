@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "plune_version": "0.1.0",
+  "started_at": "2026-12-04T11:48:43.021Z",
+  "finished_at": "2026-12-04T11:48:43.097Z",
+  "config_hash": "de9c13409ea42855bf437cdd52027f1b0006caedb1c8360da41b1efcbbabfd34",
+  "summary": {
+    "total": 3,
+    "passed": 2,
+    "failed": 1,
+    "errored": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "cost_usd": 0,
+    "duration_ms": 76,
+    "cache": {
+      "from_cache": 0,
+      "from_model": 0,
+      "missed": 0,
+      "errored": 0,
+      "saved": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0
+      },
+      "stubbed": 3
+    }
+  },
+  "evals": [
+    {
+      "id": "contains-22",
+      "tags": [],
+      "rows": [
+        {
+          "vars": {
+            "p": "CT-0"
+          },
+          "output": "The default SSH port is 22.",
+          "cached": false,
+          "usage": {
+            "input_tokens": 5,
+            "output_tokens": 9,
+            "cost_usd": 0,
+            "priced": true
+          },
+          "latency_ms": 59,
+          "assertions": [
+            {
+              "type": "contains",
+              "passed": true
+            }
+          ],
+          "stubbed": true
+        },
+        {
+          "vars": {
+            "p": "CT-1"
+          },
+          "output": "The default SSH port is not 22. It is 23.",
+          "cached": false,
+          "usage": {
+            "input_tokens": 5,
+            "output_tokens": 9,
+            "cost_usd": 0,
+            "priced": true
+          },
+          "latency_ms": 59,
+          "assertions": [
+            {
+              "type": "contains",
+              "passed": true
+            }
+          ],
+          "stubbed": true
+        },
+        {
+          "vars": {
+            "p": "CT-2"
+          },
+          "output": "The default SSH port is 23.",
+          "cached": false,
+          "usage": {
+            "input_tokens": 5,
+            "output_tokens": 9,
+            "cost_usd": 0,
+            "priced": true
+          },
+          "latency_ms": 61,
+          "assertions": [
+            {
+              "type": "contains",
+              "passed": false,
+              "reason": "expected output to contain: \"22\""
+            }
+          ],
+          "stubbed": true
+        }
+      ],
+      "passed": false,
+      "measured": {
+        "runs": 1,
+        "rows": 3,
+        "rows_hash": "615dfd3b0d3be5654fcad3dbbd1fc372d946dd6e66f4c7a7884782215a2f39ba",
+        "assertions_hash": "7fd61135c4e50fbc1c71fa49e779b120e13f1c9cf9aea6cebeb5b65c94389ee7",
+        "model": "openai/gpt-4o-mini"
+      },
+      "stubs": {
+        "never_called": [],
+        "unmatched": []
+      }
+    }
+  ]
+}

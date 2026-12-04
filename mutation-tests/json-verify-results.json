@@ -1,0 +1,50 @@
+{
+ "key-order changed": {
+  "auto": "10/10 pass",
+  "strict": "10/10 pass"
+ },
+ "compact whitespace": {
+  "auto": "10/10 pass",
+  "strict": "10/10 pass"
+ },
+ "markdown fence": {
+  "auto": "10/10 pass",
+  "strict": "0/10 pass"
+ },
+ "value changed": {
+  "auto": "0/10 pass",
+  "strict": "0/10 pass"
+ },
+ "field missing": {
+  "auto": "0/10 pass",
+  "strict": "0/10 pass"
+ },
+ "number as string": {
+  "auto": "0/10 pass",
+  "strict": "0/10 pass"
+ },
+ "null value": {
+  "auto": "0/10 pass",
+  "strict": "0/10 pass"
+ },
+ "broken JSON": {
+  "auto": "0/10 pass",
+  "strict": "0/10 pass"
+ },
+ "duplicate key (wrong first)": {
+  "auto": "10/10 pass",
+  "strict": "10/10 pass"
+ },
+ "extra field": {
+  "auto": "0/10 pass",
+  "strict": "0/10 pass"
+ },
+ "prose around JSON": {
+  "auto": "10/10 pass",
+  "strict": "0/10 pass"
+ },
+ "number format 371.640": {
+  "auto": "10/10 pass",
+  "strict": "10/10 pass"
+ }
+}
